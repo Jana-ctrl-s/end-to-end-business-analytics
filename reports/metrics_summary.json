@@ -1,5 +1,5 @@
 {
-  "total_pipeline_duration_seconds": 37.94,
+  "total_pipeline_duration_seconds": 42.29,
   "pipeline_under_15_min_sla": true,
   "etl_error_rate_pct": 0.0,
   "etl_under_0_1_pct_sla": true,
@@ -25,9 +25,9 @@
     "business_note": "False Negatives carry higher revenue loss risk than False Positives; lowering probability alert threshold from 0.50 to 0.42 improves recall for high-CLV accounts."
   },
   "requests_tested": 100,
-  "api_mean_latency_ms": 14.46,
-  "api_p50_latency_ms": 13.95,
-  "api_p95_latency_ms": 15.05,
-  "api_p99_latency_ms": 16.68,
+  "api_mean_latency_ms": 33.92,
+  "api_p50_latency_ms": 31.79,
+  "api_p95_latency_ms": 48.94,
+  "api_p99_latency_ms": 88.41,
   "api_p95_under_200ms_sla": true
 }

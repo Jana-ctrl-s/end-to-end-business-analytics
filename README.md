@@ -20,11 +20,11 @@
 | Objective Dimension | Target Metric / SLA | Verified Result | Status |
 |---|---|---|---|
 | **Multi-Source Ingestion** | Automated SQL + REST API + Web Scraper | SQL DB (`4,000` customers, `36,554` raw orders) + Open-ER FX (`166` currencies) + World Bank GDP + BeautifulSoup4 | **Passed** |
-| **ETL Execution & Quality** | Runtime `< 15 min` \| Error `< 0.1%` | **`11.77 s` ETL** (`136.85 s` total pipeline) \| **`0.0000%` error** across `52,188` records | **Passed** |
+| **ETL Execution & Quality** | Runtime `< 15 min` \| Error `< 0.1%` | **`2.30 s` ETL** (`42.29 s` total pipeline) \| **`0.0000%` error** across `52,188` records | **Passed** |
 | **Churn Classification** | Test `F1 >= 0.82` | **Test `F1 = 0.9670`** \| **`ROC-AUC = 0.9871`** (`LogisticRegression` 5-Fold CV) | **Passed** |
-| **12M CLV Regression** | Test `R² >= 0.80` & `RMSE <` Baseline | **Test `R² = 0.9781`** \| **`RMSE = $2,843.21`** vs Ridge `$5,470.84` vs Dummy `$19,254.47` (`LGBMRegressor`) | **Passed** |
+| **12M CLV Regression** | Test `R² >= 0.80` & `RMSE <` Baseline | **Test `R² = 0.9797`** \| **`RMSE = $2,738.48`** vs Ridge `$5,470.84` vs Dummy `$19,254.47` (`XGBRegressor`) | **Passed** |
 | **Behavioral Segmentation** | Silhouette `>= 0.50` | **Silhouette = `0.5501`** (`KMeans_k4`, Davies-Bouldin = `0.6495`) | **Passed** |
-| **Production API Latency** | API `P95 < 200 ms` | **`P95 = 110.55 ms`** (`P50 = 75.88 ms`, `Mean = 76.52 ms` over 100 requests) | **Passed** |
+| **Production API Latency** | API `P95 < 200 ms` | **`P95 = 48.94 ms`** (`P50 = 31.79 ms`, `Mean = 33.92 ms` over 100 requests) | **Passed** |
 | **Software Quality & QA** | `0` Flake8 errors \| `>= 80%` Coverage | **`0` Flake8 errors** \| **`15/15` Pytest passed** \| **`86.45%` line coverage** | **Passed** |
 
 ---

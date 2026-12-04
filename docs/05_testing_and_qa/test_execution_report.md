@@ -11,15 +11,15 @@
 | Verification Gate | Command Executed | Target Threshold | Verified Result | Status |
 |---|---|---|---|---|
 | **Flake8 Static Linting** | `python -m flake8 src api dashboard tests scripts` | `0` fatal errors | **`0` errors** | **PASSED** |
-| **Pytest Suite** | `python -m pytest --cov=src --cov=api --cov-fail-under=80` | `100%` pass | **`15 / 15 passed`** (`63.70 s`) | **PASSED** |
+| **Pytest Suite** | `python -m pytest --cov=src --cov=api --cov-fail-under=80` | `100%` pass | **`15 / 15 passed`** (`73.80 s`) | **PASSED** |
 | **Code Line Coverage** | `Coverage.py` (`src/` + `api/`) | `>= 80.00%` | **`86.45%`** (`1,301 / 1,505` stmts) | **PASSED** |
-| **FastAPI Latency SLA** | `python -m scripts.benchmark_api` (`100` reqs) | `P95 < 200.0 ms` | **`P95 = 110.55 ms`** (`P50 = 75.88 ms`) | **PASSED** |
-| **Streamlit Smoke Probe** | `python -m streamlit run dashboard/app.py` (`8509`) | HTTP `200` + `ok` | `/_stcore/health = ok`, `/ = 200` | **PASSED** |
+| **FastAPI Latency SLA** | `python -m scripts.benchmark_api` (`100` reqs) | `P95 < 200.0 ms` | **`P95 = 48.94 ms`** (`P50 = 31.79 ms`) | **PASSED** |
+| **Streamlit Smoke Probe** | `AppTest` + `streamlit run dashboard/app.py` | `0` exceptions / HTTP `200` | `AppTest` `0` errors (`13` metrics), `/ = 200` | **PASSED** |
 | **Jupyter Notebooks** | `python -m scripts.build_notebooks` (`nbconvert`) | `0` execution errors | **3 / 3 notebooks executed** | **PASSED** |
 
 ---
 
-## 2. Pytest Coverage Breakdown by Module (`task-356` Output)
+## 2. Pytest Coverage Breakdown by Module (`pytest --cov` Output)
 
 | Module | Statements | Missed | Coverage |
 |---|---:|---:|---:|
@@ -44,7 +44,7 @@
 ## 3. FastAPI Latency Benchmark (`100` Sequential Requests)
 
 - **Endpoint Tested:** `POST /api/v1/predict/customer-360`
-- **Mean Latency:** `76.52 ms`
-- **P50 (Median) Latency:** `75.88 ms`
-- **P95 Latency:** `110.55 ms` (`< 200.0 ms` SLA)
-- **P99 Latency:** `117.41 ms`
+- **Mean Latency:** `33.92 ms`
+- **P50 (Median) Latency:** `31.79 ms`
+- **P95 Latency:** `48.94 ms` (`< 200.0 ms` SLA)
+- **P99 Latency:** `88.41 ms`

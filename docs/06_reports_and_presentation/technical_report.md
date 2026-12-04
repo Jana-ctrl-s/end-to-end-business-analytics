@@ -23,7 +23,7 @@ To eliminate temporal leakage, all behavioral features (`recency_days`, `order_f
 | Numeric Domain Outliers Clamped | `240` (`delivery_days = 999`, negative shipping, extreme resolution hours) |
 | Casing & Whitespace Standardized | `1,582` labels |
 | Pydantic v2 Records Validated | `52,188` records (`0` validation errors -> **`0.0000%` error rate**) |
-| ETL Pipeline Duration | **`11.77 seconds`** |
+| ETL Pipeline Duration | **`2.30 seconds`** |
 
 Cleaned staging tables and 5 analytical views (`vw_executive_kpis`, `vw_monthly_revenue_trends`, `vw_regional_performance`, `vw_product_profitability`, `vw_customer_churn_risk`) are published into `data/processed/analytics_warehouse.db`.
 
@@ -38,9 +38,9 @@ All experiments were logged to a local SQLite MLflow backend (`mlflow.db`) and e
 | Model | 5-Fold CV F1 | Test Accuracy | Precision | Recall | Test F1 | ROC-AUC | PR-AUC |
 |---|---|---|---|---|---|---|---|
 | **LogisticRegression (Champion)** | **0.9671** | **0.9688** | **0.9506** | **0.9839** | **0.9670** | **0.9871** | **0.9801** |
-| XGBClassifier | 0.9660 | 0.9675 | 0.9505 | 0.9812 | 0.9656 | 0.9833 | 0.9709 |
-| LGBMClassifier | 0.9657 | 0.9675 | 0.9505 | 0.9812 | 0.9656 | 0.9829 | 0.9716 |
 | RandomForestClassifier | 0.9644 | 0.9675 | 0.9505 | 0.9812 | 0.9656 | 0.9851 | 0.9712 |
+| LGBMClassifier | 0.9657 | 0.9675 | 0.9505 | 0.9812 | 0.9656 | 0.9829 | 0.9716 |
+| XGBClassifier | 0.9650 | 0.9675 | 0.9505 | 0.9812 | 0.9656 | 0.9826 | 0.9690 |
 
 **Selection Rationale:** `LogisticRegression` achieved the highest 5-fold CV F1 (`0.9671`), Test F1 (`0.9670`), and ROC-AUC (`0.9871`) while offering direct linear log-odds interpretability and sub-millisecond scoring latency. Confusion matrix on 800 held-out accounts: `[[409 TN, 19 FP], [6 FN, 366 TP]]`.
 
@@ -48,13 +48,13 @@ All experiments were logged to a local SQLite MLflow backend (`mlflow.db`) and e
 
 | Model | 5-Fold CV `R²` | Test `R²` | Test RMSE (USD) | Test MAE (USD) |
 |---|---|---|---|---|
-| **LGBMRegressor (Champion)** | **0.9672** | **0.9781** | **\$2,843.21** | **\$1,387.47** |
-| XGBRegressor | 0.9657 | 0.9778 | \$2,862.21 | \$1,330.80 |
-| RandomForestRegressor | 0.9652 | 0.9733 | \$3,138.06 | \$1,448.74 |
+| **XGBRegressor (Champion)** | **0.9656** | **0.9797** | **\$2,738.48** | **\$1,251.13** |
+| LGBMRegressor | 0.9672 | 0.9781 | \$2,843.21 | \$1,387.47 |
+| RandomForestRegressor | 0.9652 | 0.9733 | \$3,137.89 | \$1,448.13 |
 | RidgeRegression | 0.8934 | 0.9189 | \$5,470.84 | \$3,147.42 |
 | DummyBaseline | -0.0018 | -0.0047 | \$19,254.47 | \$13,052.95 |
 
-**Selection Rationale:** `LGBMRegressor` reduced RMSE by **85.2%** relative to `DummyBaseline` (`\$2,843.21` vs `\$19,254.47`) and **48.0%** relative to linear `RidgeRegression`, capturing non-linear retention and tenure interactions cleanly.
+**Selection Rationale:** `XGBRegressor` reduced RMSE by **85.8%** relative to `DummyBaseline` (`\$2,738.48` vs `\$19,254.47`) and **49.9%** relative to linear `RidgeRegression`, capturing non-linear retention and tenure interactions cleanly.
 
 ### 2.3 Task 3 — Behavioral Customer Segmentation (Target: Silhouette `>= 0.50`)
 
@@ -75,6 +75,6 @@ All experiments were logged to a local SQLite MLflow backend (`mlflow.db`) and e
 ## 3. Error Analysis, Limitations & Serving Latency
 
 - **Classification Error Analysis (`reports/error_analysis.json`):** Only `6` False Negatives and `19` False Positives occurred across `800` test customers. Because False Negatives carry higher revenue loss risk, lowering the operational trigger threshold from `0.50` to `0.42` further protects high-CLV accounts.
-- **Segment-Level Regression MAE:** `SMB = \$449.74`, `Mid-Market = \$1,339.79`, `Enterprise = \$2,546.88` (reflecting wider absolute spend dispersion among large enterprise contracts).
+- **Segment-Level Regression MAE:** `SMB = \$395.88`, `Mid-Market = \$1,178.80`, `Enterprise = \$2,347.69` (reflecting wider absolute spend dispersion among large enterprise contracts).
 - **Known Limitations:** Static observation cutoff (`2025-12-31`) without live clickstream telemetry; annual macro GDP snapshots rather than quarterly high-frequency indices.
-- **FastAPI Serving Latency (`scripts/benchmark_api.py`):** Across `100` sequential Customer-360 inference requests: **Mean = `76.52 ms` / P50 = `75.88 ms` / P95 = `110.55 ms` / P99 = `117.41 ms`** (well below `< 200 ms` SLA). *(Note: exact mean is printed in `metrics_summary.json`.)*
+- **FastAPI Serving Latency (`scripts/benchmark_api.py`):** Across `100` sequential Customer-360 inference requests: **Mean = `33.92 ms` / P50 = `31.79 ms` / P95 = `48.94 ms` / P99 = `88.41 ms`** (well below `< 200 ms` SLA).
