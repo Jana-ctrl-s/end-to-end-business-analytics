@@ -66,19 +66,23 @@ def _plot_eda_revenue_trend(orders: pd.DataFrame) -> None:
         color=PALETTE["green"],
         label="Net Profit ($K)",
     )
-    cutoff_idx = max(0, int((monthly["order_month"] <= "2025-12").sum()) - 1)
+    cutoff_month = settings.feature_cutoff_date[:7]
+    cutoff_idx = max(0, int((monthly["order_month"] <= cutoff_month).sum()) - 1)
     ax.axvline(
         x=cutoff_idx,
         color=PALETTE["orange"],
         ls="--",
         lw=1.5,
-        label="ML Feature Cutoff (2025-12)",
+        label=f"ML Feature Cutoff ({cutoff_month})",
     )
     step = max(1, len(monthly) // 10)
     ax.set_xticks(x[::step])
     ax.set_xticklabels(monthly["order_month"].iloc[::step], rotation=35, ha="right")
     ax.set_ylabel("USD (Thousands)")
-    ax.set_title("Monthly Enterprise Gross Revenue & Net Profit Trajectory (2024–2026)")
+    ax.set_title(
+        "Monthly Gross Revenue & Net Profit Trajectory "
+        f"({monthly['order_month'].iloc[0]} to {monthly['order_month'].iloc[-1]})"
+    )
     ax.grid(axis="y", alpha=0.3)
     ax.legend(frameon=False)
     plt.tight_layout()
@@ -387,7 +391,8 @@ def run_error_analysis(
         },
         "regression_error_by_segment_mae_usd": seg_mae,
         "limitations": [
-            "Model features are anchored at historical cutoff (2025-12-31) without clickstream.",
+            f"Model features are anchored at historical cutoff ({settings.feature_cutoff_date}) "
+            "without clickstream.",
             "Enterprise accounts exhibit wider CLV variance, raising segment-level MAE vs SMB.",
             "External macroeconomic indicators reflect annual GDP snapshots rather than quarterly.",
         ],

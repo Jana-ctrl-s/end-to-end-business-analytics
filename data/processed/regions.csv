@@ -1,13 +1,13 @@
 region_id,macro_region,country_code,country_name,currency_code,primary_city,latitude,longitude,market_tier
-1,North America,USA,United States,USD,New York,40.7128,-74.006,Tier 1
-2,North America,CAN,Canada,CAD,Toronto,43.6532,-79.3832,Tier 1
-3,Europe,GBR,United Kingdom,GBP,London,51.5074,-0.1278,Tier 1
-4,Europe,DEU,Germany,EUR,Berlin,52.52,13.405,Tier 1
-5,Europe,FRA,France,EUR,Paris,48.8566,2.3522,Tier 1
-6,MENA,EGY,Egypt,EGP,Cairo,30.0444,31.2357,Growth
-7,MENA,ARE,United Arab Emirates,AED,Dubai,25.2048,55.2708,Tier 1
-8,MENA,SAU,Saudi Arabia,SAR,Riyadh,24.7136,46.6753,Growth
-9,APAC & LATAM,AUS,Australia,AUD,Sydney,-33.8688,151.2093,Tier 1
-10,APAC & LATAM,JPN,Japan,JPY,Tokyo,35.6762,139.6503,Tier 1
-11,APAC & LATAM,IND,India,INR,Bengaluru,12.9716,77.5946,Growth
-12,APAC & LATAM,BRA,Brazil,BRL,Sao Paulo,-23.5505,-46.6333,Emerging
+1,United Kingdom,GBR,United Kingdom,GBP,London,51.5074,-0.1278,Home Market
+2,Western Europe,DEU,Germany,EUR,Berlin,52.52,13.405,Core Export
+3,Western Europe,FRA,France,EUR,Paris,48.8566,2.3522,Core Export
+4,Southern Europe,ESP,Spain,EUR,Madrid,40.4168,-3.7038,Export
+5,Western Europe,BEL,Belgium,EUR,Brussels,50.8503,4.3517,Export
+6,Southern Europe,PRT,Portugal,EUR,Lisbon,38.7223,-9.1393,Export
+7,Western Europe,NLD,Netherlands,EUR,Amsterdam,52.3676,4.9041,Core Export
+8,Western Europe,CHE,Switzerland,CHF,Zurich,47.3769,8.5417,Export
+9,Northern Europe,SWE,Sweden,SEK,Stockholm,59.3293,18.0686,Export
+10,Southern Europe,ITA,Italy,EUR,Rome,41.9028,12.4964,Export
+11,Rest of World,AUS,Australia,AUD,Sydney,-33.8688,151.2093,Export
+12,Rest of World,WLD,Other Countries,USD,Various,0.0,0.0,Long Tail

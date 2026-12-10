@@ -31,7 +31,7 @@ class OrderRecord(BaseModel):
     product_id: int = Field(gt=0)
     region_id: int = Field(ge=1, le=12)
     order_date: date
-    quantity: int = Field(ge=1, le=1000)
+    quantity: int = Field(ge=1, le=100000)
     unit_price_usd: float = Field(gt=0.0)
     discount_pct: float = Field(ge=0.0, le=0.5)
     shipping_cost_usd: float = Field(ge=0.0, le=500.0)

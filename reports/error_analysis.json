@@ -1,20 +1,20 @@
 {
   "classification_error_summary": {
-    "total_test_samples": 800,
-    "false_positives_count": 19,
-    "false_negatives_count": 6,
-    "fp_avg_probability": 0.88,
-    "fn_avg_probability": 0.127,
-    "fn_avg_csat": 4.08,
+    "total_test_samples": 857,
+    "false_positives_count": 157,
+    "false_negatives_count": 87,
+    "fp_avg_probability": 0.692,
+    "fn_avg_probability": 0.332,
+    "fn_avg_csat": 3.8,
     "business_note": "False Negatives carry higher revenue loss risk than False Positives; lowering probability alert threshold from 0.50 to 0.42 improves recall for high-CLV accounts."
   },
   "regression_error_by_segment_mae_usd": {
-    "Enterprise": 2347.69,
-    "Mid-Market": 1178.8,
-    "SMB": 395.88
+    "Enterprise": 5799.53,
+    "Mid-Market": 1571.72,
+    "SMB": 534.45
   },
   "limitations": [
-    "Model features are anchored at historical cutoff (2025-12-31) without clickstream.",
+    "Model features are anchored at historical cutoff (2010-12-09) without clickstream.",
     "Enterprise accounts exhibit wider CLV variance, raising segment-level MAE vs SMB.",
     "External macroeconomic indicators reflect annual GDP snapshots rather than quarterly."
   ]

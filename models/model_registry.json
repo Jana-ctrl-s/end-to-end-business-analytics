@@ -1,320 +1,320 @@
 {
   "classification": {
-    "champion_name": "LogisticRegression",
+    "champion_name": "LGBMClassifier",
     "champion_metrics": {
-      "model_name": "LogisticRegression",
-      "cv_f1": 0.9671,
-      "test_accuracy": 0.9688,
-      "test_precision": 0.9506,
-      "test_recall": 0.9839,
-      "test_f1": 0.967,
-      "test_roc_auc": 0.9871,
-      "test_pr_auc": 0.9801
+      "model_name": "LGBMClassifier",
+      "cv_f1": 0.7577,
+      "test_accuracy": 0.7153,
+      "test_precision": 0.7032,
+      "test_recall": 0.8105,
+      "test_f1": 0.753,
+      "test_roc_auc": 0.7668,
+      "test_pr_auc": 0.7664
     },
     "benchmark": [
       {
-        "model_name": "LogisticRegression",
-        "cv_f1": 0.9671,
-        "test_accuracy": 0.9688,
-        "test_precision": 0.9506,
-        "test_recall": 0.9839,
-        "test_f1": 0.967,
-        "test_roc_auc": 0.9871,
-        "test_pr_auc": 0.9801
+        "model_name": "LGBMClassifier",
+        "cv_f1": 0.7577,
+        "test_accuracy": 0.7153,
+        "test_precision": 0.7032,
+        "test_recall": 0.8105,
+        "test_f1": 0.753,
+        "test_roc_auc": 0.7668,
+        "test_pr_auc": 0.7664
       },
       {
         "model_name": "RandomForestClassifier",
-        "cv_f1": 0.9644,
-        "test_accuracy": 0.9675,
-        "test_precision": 0.9505,
-        "test_recall": 0.9812,
-        "test_f1": 0.9656,
-        "test_roc_auc": 0.9851,
-        "test_pr_auc": 0.9712
-      },
-      {
-        "model_name": "LGBMClassifier",
-        "cv_f1": 0.9657,
-        "test_accuracy": 0.9675,
-        "test_precision": 0.9505,
-        "test_recall": 0.9812,
-        "test_f1": 0.9656,
-        "test_roc_auc": 0.9829,
-        "test_pr_auc": 0.9716
+        "cv_f1": 0.7592,
+        "test_accuracy": 0.7095,
+        "test_precision": 0.6944,
+        "test_recall": 0.817,
+        "test_f1": 0.7508,
+        "test_roc_auc": 0.766,
+        "test_pr_auc": 0.7718
       },
       {
         "model_name": "XGBClassifier",
-        "cv_f1": 0.965,
-        "test_accuracy": 0.9675,
-        "test_precision": 0.9505,
-        "test_recall": 0.9812,
-        "test_f1": 0.9656,
-        "test_roc_auc": 0.9826,
-        "test_pr_auc": 0.969
+        "cv_f1": 0.7553,
+        "test_accuracy": 0.7036,
+        "test_precision": 0.6983,
+        "test_recall": 0.7865,
+        "test_f1": 0.7398,
+        "test_roc_auc": 0.7647,
+        "test_pr_auc": 0.7642
+      },
+      {
+        "model_name": "LogisticRegression",
+        "cv_f1": 0.7578,
+        "test_accuracy": 0.6896,
+        "test_precision": 0.6811,
+        "test_recall": 0.7908,
+        "test_f1": 0.7319,
+        "test_roc_auc": 0.7539,
+        "test_pr_auc": 0.7494
       }
     ],
     "confusion_matrix": [
       [
-        409,
-        19
+        241,
+        157
       ],
       [
-        6,
-        366
+        87,
+        372
       ]
     ],
     "feature_importances": [
       {
         "feature": "recency_days",
-        "importance": 0.1231
+        "importance": 0.1856
       },
       {
-        "feature": "order_frequency",
-        "importance": 0.0794
-      },
-      {
-        "feature": "spend_momentum_ratio",
-        "importance": 0.0774
-      },
-      {
-        "feature": "contract_type_Monthly",
-        "importance": 0.0701
-      },
-      {
-        "feature": "avg_csat",
-        "importance": 0.0573
-      },
-      {
-        "feature": "contract_type_2-Year",
-        "importance": 0.0556
-      },
-      {
-        "feature": "avg_nps",
-        "importance": 0.0505
-      },
-      {
-        "feature": "escalation_rate",
-        "importance": 0.0465
-      },
-      {
-        "feature": "avg_delivery_days",
-        "importance": 0.0415
-      },
-      {
-        "feature": "primary_category_Managed Services",
-        "importance": 0.0378
-      },
-      {
-        "feature": "macro_region_Europe",
-        "importance": 0.024
+        "feature": "avg_order_value_usd",
+        "importance": 0.1063
       },
       {
         "feature": "hist_total_profit_usd",
-        "importance": 0.0229
+        "importance": 0.1004
+      },
+      {
+        "feature": "recent_90d_revenue_usd",
+        "importance": 0.0951
+      },
+      {
+        "feature": "account_tenure_days",
+        "importance": 0.0895
+      },
+      {
+        "feature": "hist_total_revenue_usd",
+        "importance": 0.0884
+      },
+      {
+        "feature": "spend_momentum_ratio",
+        "importance": 0.0814
+      },
+      {
+        "feature": "order_frequency",
+        "importance": 0.0804
+      },
+      {
+        "feature": "competitor_price_index",
+        "importance": 0.0561
+      },
+      {
+        "feature": "return_rate",
+        "importance": 0.0305
+      },
+      {
+        "feature": "support_tickets_count",
+        "importance": 0.02
+      },
+      {
+        "feature": "macro_region_Western Europe",
+        "importance": 0.0151
       }
     ]
   },
   "regression": {
-    "champion_name": "XGBRegressor",
+    "champion_name": "RandomForestRegressor",
     "champion_metrics": {
-      "model_name": "XGBRegressor",
-      "cv_r2": 0.9656,
-      "test_rmse": 2738.48,
-      "test_mae": 1251.13,
-      "test_r2": 0.9797
+      "model_name": "RandomForestRegressor",
+      "cv_r2": 0.6289,
+      "test_rmse": 3447.58,
+      "test_mae": 1313.63,
+      "test_r2": 0.8158
     },
     "baseline_metrics": {
       "model_name": "DummyBaseline",
-      "cv_r2": -0.0018,
-      "test_rmse": 19254.47,
-      "test_mae": 13052.95,
-      "test_r2": -0.0047
+      "cv_r2": -0.001,
+      "test_rmse": 8045.25,
+      "test_mae": 2709.32,
+      "test_r2": -0.0028
     },
     "benchmark": [
       {
-        "model_name": "XGBRegressor",
-        "cv_r2": 0.9656,
-        "test_rmse": 2738.48,
-        "test_mae": 1251.13,
-        "test_r2": 0.9797
-      },
-      {
-        "model_name": "LGBMRegressor",
-        "cv_r2": 0.9672,
-        "test_rmse": 2843.21,
-        "test_mae": 1387.47,
-        "test_r2": 0.9781
-      },
-      {
         "model_name": "RandomForestRegressor",
-        "cv_r2": 0.9652,
-        "test_rmse": 3137.89,
-        "test_mae": 1448.13,
-        "test_r2": 0.9733
+        "cv_r2": 0.6289,
+        "test_rmse": 3447.58,
+        "test_mae": 1313.63,
+        "test_r2": 0.8158
       },
       {
         "model_name": "RidgeRegression",
-        "cv_r2": 0.8934,
-        "test_rmse": 5470.84,
-        "test_mae": 3147.42,
-        "test_r2": 0.9189
+        "cv_r2": 0.7767,
+        "test_rmse": 4229.44,
+        "test_mae": 1508.97,
+        "test_r2": 0.7228
+      },
+      {
+        "model_name": "XGBRegressor",
+        "cv_r2": 0.6813,
+        "test_rmse": 5293.05,
+        "test_mae": 1504.44,
+        "test_r2": 0.5659
+      },
+      {
+        "model_name": "LGBMRegressor",
+        "cv_r2": 0.5377,
+        "test_rmse": 5836.97,
+        "test_mae": 1556.21,
+        "test_r2": 0.4721
       },
       {
         "model_name": "DummyBaseline",
-        "cv_r2": -0.0018,
-        "test_rmse": 19254.47,
-        "test_mae": 13052.95,
-        "test_r2": -0.0047
+        "cv_r2": -0.001,
+        "test_rmse": 8045.25,
+        "test_mae": 2709.32,
+        "test_r2": -0.0028
       }
     ],
     "feature_importances": [
       {
-        "feature": "hist_total_revenue_usd",
-        "importance": 0.248
-      },
-      {
         "feature": "recent_90d_revenue_usd",
-        "importance": 0.2232
-      },
-      {
-        "feature": "log_hist_revenue",
-        "importance": 0.1746
-      },
-      {
-        "feature": "recency_days",
-        "importance": 0.1064
-      },
-      {
-        "feature": "account_tenure_days",
-        "importance": 0.0704
+        "importance": 0.6568
       },
       {
         "feature": "hist_total_profit_usd",
-        "importance": 0.0691
+        "importance": 0.1137
       },
       {
-        "feature": "acquisition_channel_Cloud Marketplace",
-        "importance": 0.0138
+        "feature": "hist_total_revenue_usd",
+        "importance": 0.069
       },
       {
-        "feature": "contract_type_2-Year",
-        "importance": 0.01
+        "feature": "log_hist_revenue",
+        "importance": 0.0629
       },
       {
         "feature": "avg_order_value_usd",
-        "importance": 0.0077
-      },
-      {
-        "feature": "contract_type_Annual",
-        "importance": 0.0064
+        "importance": 0.0539
       },
       {
         "feature": "return_rate",
-        "importance": 0.0053
+        "importance": 0.0087
+      },
+      {
+        "feature": "spend_momentum_ratio",
+        "importance": 0.0078
       },
       {
         "feature": "order_frequency",
+        "importance": 0.0061
+      },
+      {
+        "feature": "recency_days",
         "importance": 0.0051
+      },
+      {
+        "feature": "account_tenure_days",
+        "importance": 0.0047
+      },
+      {
+        "feature": "support_tickets_count",
+        "importance": 0.0027
+      },
+      {
+        "feature": "primary_category_Bags & Storage",
+        "importance": 0.0026
       }
     ],
-    "residual_std": 2737.24
+    "residual_std": 3444.62
   },
   "clustering": {
     "champion_name": "KMeans_k4",
     "champion_metrics": {
       "model_name": "KMeans_k4",
-      "silhouette_score": 0.5501,
-      "davies_bouldin": 0.6495,
-      "calinski_harabasz": 8949.06
+      "silhouette_score": 0.3939,
+      "davies_bouldin": 0.8632,
+      "calinski_harabasz": 2559.3
     },
     "benchmark": [
       {
         "model_name": "KMeans_k4",
-        "silhouette_score": 0.5501,
-        "davies_bouldin": 0.6495,
-        "calinski_harabasz": 8949.06
+        "silhouette_score": 0.3939,
+        "davies_bouldin": 0.8632,
+        "calinski_harabasz": 2559.3
       },
       {
         "model_name": "Agglomerative_k4",
-        "silhouette_score": 0.5482,
-        "davies_bouldin": 0.6531,
-        "calinski_harabasz": 8924.95
+        "silhouette_score": 0.3322,
+        "davies_bouldin": 0.853,
+        "calinski_harabasz": 2174.33
       },
       {
         "model_name": "GaussianMixture_k4",
-        "silhouette_score": 0.5465,
-        "davies_bouldin": 0.655,
-        "calinski_harabasz": 8871.12
+        "silhouette_score": 0.0339,
+        "davies_bouldin": 1.9053,
+        "calinski_harabasz": 703.71
       }
     ],
     "k_scan": [
       {
         "k": 2,
-        "inertia": 10108.23,
-        "silhouette": 0.491
+        "inertia": 12386.9,
+        "silhouette": 0.3358
       },
       {
         "k": 3,
-        "inertia": 4018.61,
-        "silhouette": 0.6306
+        "inertia": 8654.21,
+        "silhouette": 0.4017
       },
       {
         "k": 4,
-        "inertia": 2591.17,
-        "silhouette": 0.5501
+        "inertia": 6135.71,
+        "silhouette": 0.3939
       },
       {
         "k": 5,
-        "inertia": 2293.14,
-        "silhouette": 0.4666
+        "inertia": 5063.42,
+        "silhouette": 0.3697
       },
       {
         "k": 6,
-        "inertia": 2070.37,
-        "silhouette": 0.3961
+        "inertia": 4407.62,
+        "silhouette": 0.3384
       },
       {
         "k": 7,
-        "inertia": 1866.81,
-        "silhouette": 0.3351
+        "inertia": 4001.15,
+        "silhouette": 0.3309
       }
     ],
     "cluster_profiles": [
       {
         "cluster_label": "At-Risk High-Friction",
-        "customers": 887,
-        "avg_recency_days": 99.82,
-        "avg_frequency": 5.97,
-        "avg_hist_revenue": 6449.13,
-        "avg_csat": 2.24,
-        "churn_rate_pct": 94.02
+        "customers": 22,
+        "avg_recency_days": 3.27,
+        "avg_frequency": 82.41,
+        "avg_hist_revenue": 117083.48,
+        "avg_csat": 3.8,
+        "churn_rate_pct": 4.55
       },
       {
         "cluster_label": "Dormant Price-Sensitive",
-        "customers": 1014,
-        "avg_recency_days": 244.22,
-        "avg_frequency": 2.54,
-        "avg_hist_revenue": 1626.08,
-        "avg_csat": 3.5,
-        "churn_rate_pct": 96.65
+        "customers": 976,
+        "avg_recency_days": 245.01,
+        "avg_frequency": 1.49,
+        "avg_hist_revenue": 676.14,
+        "avg_csat": 3.8,
+        "churn_rate_pct": 78.38
       },
       {
         "cluster_label": "Enterprise Champions",
-        "customers": 867,
-        "avg_recency_days": 17.11,
-        "avg_frequency": 13.08,
-        "avg_hist_revenue": 29178.04,
-        "avg_csat": 4.61,
-        "churn_rate_pct": 0.12
+        "customers": 1001,
+        "avg_recency_days": 32.55,
+        "avg_frequency": 9.86,
+        "avg_hist_revenue": 7738.31,
+        "avg_csat": 3.8,
+        "churn_rate_pct": 18.28
       },
       {
         "cluster_label": "Loyal Growth Mid-Market",
-        "customers": 1232,
-        "avg_recency_days": 42.69,
-        "avg_frequency": 8.08,
-        "avg_hist_revenue": 10476.02,
-        "avg_csat": 4.11,
-        "churn_rate_pct": 3.65
+        "customers": 2286,
+        "avg_recency_days": 48.96,
+        "avg_frequency": 2.55,
+        "avg_hist_revenue": 1154.24,
+        "avg_csat": 3.8,
+        "churn_rate_pct": 58.97
       }
     ]
   }

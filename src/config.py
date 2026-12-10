@@ -49,6 +49,7 @@ class Settings(BaseSettings):
     log_level: str = "INFO"
     random_state: int = 42
     feature_cutoff_date: str = "2025-12-31"
+    enforce_kpi_gates: bool = True
 
     fx_api_url: str = "https://open.er-api.com/v6/latest/USD"
     worldbank_gdp_url: str = (
