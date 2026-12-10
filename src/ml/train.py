@@ -13,6 +13,7 @@ import mlflow
 import numpy as np
 import pandas as pd
 from lightgbm import LGBMClassifier, LGBMRegressor
+from sklearn.base import clone
 from sklearn.cluster import AgglomerativeClustering, KMeans
 from sklearn.decomposition import PCA
 from sklearn.dummy import DummyRegressor
@@ -76,6 +77,74 @@ def _kpi_gate(passed: bool, message: str) -> None:
     logger.warning("KPI target missed (gate not enforced): %s", message)
 
 
+_N_ITER = 60
+
+# Shared search space for the two gradient-boosting libraries.
+_BOOSTING_SPACE: dict[str, list[Any]] = {
+    "model__n_estimators": [50, 100, 150, 250, 400, 600],
+    "model__learning_rate": [0.005, 0.01, 0.02, 0.03, 0.06, 0.1, 0.3],
+    "model__subsample": [0.6, 0.8, 0.95, 1.0],
+    "model__colsample_bytree": [0.6, 0.8, 1.0],
+    "model__reg_lambda": [1, 3, 10, 30],
+}
+
+
+def _tune(
+    name: str,
+    pipe: Pipeline,
+    space: dict[str, Any],
+    search_type: str,
+    X: pd.DataFrame,
+    y: pd.Series,
+    cv: Any,
+    scoring: str,
+    log: list[dict[str, Any]],
+) -> tuple[Pipeline, float]:
+    """Search ``space`` by cross-validation; keep the defaults if nothing beats them."""
+    default_cv = float(cross_val_score(pipe, X, y, cv=cv, scoring=scoring, n_jobs=-1).mean())
+    if search_type == "grid":
+        search = GridSearchCV(pipe, space, cv=cv, scoring=scoring, n_jobs=-1)
+    else:
+        search = RandomizedSearchCV(
+            pipe,
+            param_distributions=space,
+            n_iter=_N_ITER,
+            cv=cv,
+            scoring=scoring,
+            random_state=settings.random_state,
+            n_jobs=-1,
+        )
+    search.fit(X, y)
+    use_default = default_cv > float(search.best_score_)
+    best_pipe = clone(pipe).fit(X, y) if use_default else search.best_estimator_
+    best_cv = default_cv if use_default else float(search.best_score_)
+    res = search.cv_results_
+    tried = len(res["params"])
+
+    def _short(params: dict[str, Any]) -> dict[str, Any]:
+        return {k.replace("model__", ""): v for k, v in params.items()}
+
+    log.append(
+        {
+            "model": name,
+            "search": search_type,
+            "space_size": int(np.prod([len(v) for v in space.values()])),
+            "tried": tried,
+            "fits": tried * cv.get_n_splits(),
+            "grid": _short(space),
+            "default_cv": round(default_cv, 4),
+            "best_cv": round(best_cv, 4),
+            "best_params": {} if use_default else _short(search.best_params_),
+            "trials": [
+                {"params": _short(p), "mean": round(float(m), 4), "std": round(float(d), 4)}
+                for p, m, d in zip(res["params"], res["mean_test_score"], res["std_test_score"])
+            ],
+        }
+    )
+    logger.info("Tuned [%s]: CV %s default=%.4f best=%.4f", name, scoring, default_cv, best_cv)
+    return best_pipe, best_cv
+
+
 def _configure_mlflow() -> None:
     """Point MLflow tracking URI to local SQLite backend with local artifact root."""
     os.environ.setdefault("GIT_PYTHON_REFRESH", "quiet")
@@ -124,48 +193,43 @@ def train_churn_models(df: pd.DataFrame) -> dict[str, Any]:
     candidates: list[tuple[str, Any, dict[str, Any], str]] = [
         (
             "LogisticRegression",
-            LogisticRegression(max_iter=1000, random_state=settings.random_state),
-            {"model__C": [0.1, 0.5, 1.0, 5.0]},
+            LogisticRegression(max_iter=5000, random_state=settings.random_state),
+            {
+                "model__C": [float(v) for v in np.logspace(-3, 2, 16).round(4)],
+                "model__class_weight": [None, "balanced"],
+            },
             "grid",
         ),
         (
             "RandomForestClassifier",
-            RandomForestClassifier(random_state=settings.random_state, n_jobs=-1),
+            RandomForestClassifier(random_state=settings.random_state, n_jobs=1),
             {
-                "model__n_estimators": [150, 250],
-                "model__max_depth": [6, 10, 14],
-                "model__min_samples_leaf": [3, 6],
+                "model__n_estimators": [100, 200, 400, 600],
+                "model__max_depth": [None, 3, 4, 5, 6, 8, 10, 14],
+                "model__min_samples_leaf": [1, 3, 6, 10, 20, 40],
+                "model__max_features": ["sqrt", "log2", 0.5, None],
+                "model__class_weight": [None, "balanced"],
             },
             "random",
         ),
         (
             "XGBClassifier",
-            XGBClassifier(
-                random_state=settings.random_state,
-                eval_metric="logloss",
-                n_jobs=-1,
-            ),
-            {
-                "model__n_estimators": [150, 250],
-                "model__max_depth": [3, 5, 7],
-                "model__learning_rate": [0.03, 0.06, 0.1],
-                "model__subsample": [0.8, 0.95],
-            },
+            XGBClassifier(random_state=settings.random_state, eval_metric="logloss", n_jobs=1),
+            dict(_BOOSTING_SPACE, model__max_depth=[2, 3, 4, 5, 6, 7],
+                 model__min_child_weight=[1, 3, 5, 10]),
             "random",
         ),
         (
             "LGBMClassifier",
-            LGBMClassifier(random_state=settings.random_state, verbose=-1, n_jobs=-1),
-            {
-                "model__n_estimators": [150, 250],
-                "model__max_depth": [4, 6, -1],
-                "model__learning_rate": [0.03, 0.06, 0.1],
-                "model__num_leaves": [20, 31, 45],
-            },
+            LGBMClassifier(random_state=settings.random_state, verbose=-1, n_jobs=1),
+            dict(_BOOSTING_SPACE, model__max_depth=[-1, 3, 4, 6, 8],
+                 model__num_leaves=[7, 15, 20, 31, 45, 63],
+                 model__min_child_samples=[10, 20, 40, 80], model__subsample_freq=[1]),
             "random",
         ),
     ]
 
+    tuning_log: list[dict[str, Any]] = []
     results: list[dict[str, Any]] = []
     fitted_pipelines: dict[str, Pipeline] = {}
     roc_curves_data: dict[str, dict[str, Any]] = {}
@@ -174,26 +238,15 @@ def train_churn_models(df: pd.DataFrame) -> dict[str, Any]:
         pre = build_tabular_preprocessor(CLASSIFICATION_NUM_FEATURES, CLASSIFICATION_CAT_FEATURES)
         pipe = Pipeline([("preprocessor", pre), ("model", estimator)])
 
-        if search_type == "grid":
-            search = GridSearchCV(pipe, param_grid, cv=cv, scoring="f1", n_jobs=-1)
-        else:
-            search = RandomizedSearchCV(
-                pipe,
-                param_distributions=param_grid,
-                n_iter=6,
-                cv=cv,
-                scoring="f1",
-                random_state=settings.random_state,
-                n_jobs=-1,
-            )
-        search.fit(X_train, y_train)
-        best_pipe: Pipeline = search.best_estimator_
+        best_pipe, cv_score = _tune(
+            name, pipe, param_grid, search_type, X_train, y_train, cv, "f1", tuning_log
+        )
         y_pred = best_pipe.predict(X_test)
         y_prob = best_pipe.predict_proba(X_test)[:, 1]
 
         metrics = {
             "model_name": name,
-            "cv_f1": round(float(search.best_score_), 4),
+            "cv_f1": round(cv_score, 4),
             "test_accuracy": round(float(accuracy_score(y_test, y_pred)), 4),
             "test_precision": round(float(precision_score(y_test, y_pred)), 4),
             "test_recall": round(float(recall_score(y_test, y_pred)), 4),
@@ -210,14 +263,14 @@ def train_churn_models(df: pd.DataFrame) -> dict[str, Any]:
         }
 
         with mlflow.start_run(run_name=f"churn_{name}"):
-            mlflow.log_params({k.replace("model__", ""): v for k, v in search.best_params_.items()})
+            mlflow.log_params(tuning_log[-1]["best_params"])
             mlflow.log_metrics({k: v for k, v in metrics.items() if k != "model_name"})
         logger.info(
             "Classification [%s] -> Test F1=%.4f | ROC-AUC=%.4f",
             name, metrics["test_f1"], metrics["test_roc_auc"],
         )
 
-    results_sorted = sorted(results, key=lambda r: (r["test_f1"], r["test_roc_auc"]), reverse=True)
+    results_sorted = sorted(results, key=lambda r: r["cv_f1"], reverse=True)
     champion_info = results_sorted[0]
     champion_name = champion_info["model_name"]
     champion_pipe = fitted_pipelines[champion_name]
@@ -253,6 +306,7 @@ def train_churn_models(df: pd.DataFrame) -> dict[str, Any]:
         "benchmark": results_sorted,
         "confusion_matrix": cm,
         "feature_importances": importances,
+        "tuning": tuning_log,
     }
 
 
@@ -286,43 +340,38 @@ def train_revenue_models(df: pd.DataFrame) -> dict[str, Any]:
         (
             "RidgeRegression",
             Ridge(random_state=settings.random_state),
-            {"model__alpha": [1.0, 10.0, 50.0, 100.0]},
+            {"model__alpha": [float(v) for v in np.logspace(-2, 4, 25).round(4)]},
             "grid",
         ),
         (
             "RandomForestRegressor",
-            RandomForestRegressor(random_state=settings.random_state, n_jobs=-1),
+            RandomForestRegressor(random_state=settings.random_state, n_jobs=1),
             {
-                "model__n_estimators": [150, 250],
-                "model__max_depth": [8, 12, 16],
-                "model__min_samples_leaf": [3, 6],
+                "model__n_estimators": [100, 200, 400, 600],
+                "model__max_depth": [None, 4, 6, 8, 12, 16],
+                "model__min_samples_leaf": [1, 2, 3, 6, 10, 20],
+                "model__max_features": [1.0, 0.7, 0.5, "sqrt"],
             },
             "random",
         ),
         (
             "XGBRegressor",
-            XGBRegressor(random_state=settings.random_state, n_jobs=-1),
-            {
-                "model__n_estimators": [150, 250],
-                "model__max_depth": [3, 5, 7],
-                "model__learning_rate": [0.03, 0.06, 0.1],
-                "model__subsample": [0.8, 0.95],
-            },
+            XGBRegressor(random_state=settings.random_state, n_jobs=1),
+            dict(_BOOSTING_SPACE, model__max_depth=[2, 3, 4, 5, 6, 7],
+                 model__min_child_weight=[1, 3, 5, 10]),
             "random",
         ),
         (
             "LGBMRegressor",
-            LGBMRegressor(random_state=settings.random_state, verbose=-1, n_jobs=-1),
-            {
-                "model__n_estimators": [150, 250],
-                "model__max_depth": [4, 6, -1],
-                "model__learning_rate": [0.03, 0.06, 0.1],
-                "model__num_leaves": [20, 31, 45],
-            },
+            LGBMRegressor(random_state=settings.random_state, verbose=-1, n_jobs=1),
+            dict(_BOOSTING_SPACE, model__max_depth=[-1, 3, 4, 6, 8],
+                 model__num_leaves=[7, 15, 20, 31, 45, 63],
+                 model__min_child_samples=[5, 10, 20, 40], model__subsample_freq=[1]),
             "random",
         ),
     ]
 
+    tuning_log: list[dict[str, Any]] = []
     results: list[dict[str, Any]] = [dummy_metrics]
     fitted_pipelines: dict[str, Pipeline] = {"DummyBaseline": dummy_pipe}
     preds_map: dict[str, np.ndarray] = {"DummyBaseline": dummy_pred}
@@ -334,26 +383,15 @@ def train_revenue_models(df: pd.DataFrame) -> dict[str, Any]:
         pre = build_tabular_preprocessor(REGRESSION_NUM_FEATURES, REGRESSION_CAT_FEATURES)
         pipe = Pipeline([("preprocessor", pre), ("model", estimator)])
 
-        if search_type == "grid":
-            search = GridSearchCV(pipe, param_grid, cv=cv, scoring="r2", n_jobs=-1)
-        else:
-            search = RandomizedSearchCV(
-                pipe,
-                param_distributions=param_grid,
-                n_iter=6,
-                cv=cv,
-                scoring="r2",
-                random_state=settings.random_state,
-                n_jobs=-1,
-            )
-        search.fit(X_train, y_train)
-        best_pipe: Pipeline = search.best_estimator_
+        best_pipe, cv_score = _tune(
+            name, pipe, param_grid, search_type, X_train, y_train, cv, "r2", tuning_log
+        )
         y_pred = np.clip(best_pipe.predict(X_test), 0.0, None)
         preds_map[name] = y_pred
 
         metrics = {
             "model_name": name,
-            "cv_r2": round(float(search.best_score_), 4),
+            "cv_r2": round(cv_score, 4),
             "test_rmse": round(float(np.sqrt(mean_squared_error(y_test, y_pred))), 2),
             "test_mae": round(float(mean_absolute_error(y_test, y_pred)), 2),
             "test_r2": round(float(r2_score(y_test, y_pred)), 4),
@@ -362,14 +400,14 @@ def train_revenue_models(df: pd.DataFrame) -> dict[str, Any]:
         fitted_pipelines[name] = best_pipe
 
         with mlflow.start_run(run_name=f"revenue_{name}"):
-            mlflow.log_params({k.replace("model__", ""): v for k, v in search.best_params_.items()})
+            mlflow.log_params(tuning_log[-1]["best_params"])
             mlflow.log_metrics({k: v for k, v in metrics.items() if k != "model_name"})
         logger.info(
             "Regression [%s] -> Test R2=%.4f | RMSE=$%.2f",
             name, metrics["test_r2"], metrics["test_rmse"],
         )
 
-    results_sorted = sorted(results, key=lambda r: r["test_r2"], reverse=True)
+    results_sorted = sorted(results, key=lambda r: r["cv_r2"], reverse=True)
     champion_info = results_sorted[0]
     champion_name = champion_info["model_name"]
     champion_pipe = fitted_pipelines[champion_name]
@@ -405,6 +443,7 @@ def train_revenue_models(df: pd.DataFrame) -> dict[str, Any]:
         "benchmark": results_sorted,
         "feature_importances": importances,
         "residual_std": eval_payload["residual_std"],
+        "tuning": tuning_log,
     }
 
 
@@ -570,6 +609,10 @@ def train_all_models(data_path: Path | None = None) -> dict[str, Any]:
     engine = create_engine(settings.warehouse_database_url, future=True)
     df_enriched.to_sql("stg_customer_360", engine, if_exists="replace", index=False)
 
+    tuning = {"churn": churn_res.pop("tuning"), "revenue": rev_res.pop("tuning")}
+    (settings.reports_dir / "tuning_results.json").write_text(
+        json.dumps(tuning, indent=1), encoding="utf-8"
+    )
     registry = {
         "classification": churn_res,
         "regression": rev_res,

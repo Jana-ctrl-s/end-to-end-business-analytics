@@ -1,17 +1,17 @@
 {
   "classification_error_summary": {
     "total_test_samples": 857,
-    "false_positives_count": 157,
-    "false_negatives_count": 87,
-    "fp_avg_probability": 0.692,
-    "fn_avg_probability": 0.332,
+    "false_positives_count": 236,
+    "false_negatives_count": 30,
+    "fp_avg_probability": 0.551,
+    "fn_avg_probability": 0.463,
     "fn_avg_csat": 3.8,
     "business_note": "False Negatives carry higher revenue loss risk than False Positives; lowering probability alert threshold from 0.50 to 0.42 improves recall for high-CLV accounts."
   },
   "regression_error_by_segment_mae_usd": {
-    "Enterprise": 5799.53,
-    "Mid-Market": 1571.72,
-    "SMB": 534.45
+    "Enterprise": 6851.67,
+    "Mid-Market": 1593.64,
+    "SMB": 681.03
   },
   "limitations": [
     "Model features are anchored at historical cutoff (2010-12-09) without clickstream.",
