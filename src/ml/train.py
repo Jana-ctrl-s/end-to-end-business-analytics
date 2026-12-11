@@ -546,7 +546,6 @@ def train_clustering_models(df: pd.DataFrame) -> tuple[dict[str, Any], pd.DataFr
             avg_recency_days=("recency_days", "mean"),
             avg_frequency=("order_frequency", "mean"),
             avg_hist_revenue=("hist_total_revenue_usd", "mean"),
-            avg_csat=("avg_csat", "mean"),
             churn_rate_pct=("is_churned", lambda s: float(s.mean() * 100.0)),
         )
         .round(2)

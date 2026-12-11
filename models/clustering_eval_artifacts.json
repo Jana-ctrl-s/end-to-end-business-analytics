@@ -33,8 +33,8 @@
     },
     {
       "k": 3,
-      "inertia": 8654.21,
-      "silhouette": 0.4017
+      "inertia": 8654.26,
+      "silhouette": 0.4018
     },
     {
       "k": 4,
@@ -58,47 +58,43 @@
     }
   ],
   "persona_map": {
-    "1": "At-Risk High-Friction",
-    "0": "Enterprise Champions",
-    "2": "Dormant Price-Sensitive",
-    "3": "Loyal Growth Mid-Market"
+    "1": "Top Wholesale Buyers",
+    "2": "Lapsed Buyers",
+    "0": "Regular Buyers",
+    "3": "Occasional Buyers"
   },
   "cluster_profiles": [
     {
-      "cluster_label": "At-Risk High-Friction",
-      "customers": 22,
-      "avg_recency_days": 3.27,
-      "avg_frequency": 82.41,
-      "avg_hist_revenue": 117083.48,
-      "avg_csat": 3.8,
-      "churn_rate_pct": 4.55
-    },
-    {
-      "cluster_label": "Dormant Price-Sensitive",
+      "cluster_label": "Lapsed Buyers",
       "customers": 976,
       "avg_recency_days": 245.01,
       "avg_frequency": 1.49,
       "avg_hist_revenue": 676.14,
-      "avg_csat": 3.8,
       "churn_rate_pct": 78.38
     },
     {
-      "cluster_label": "Enterprise Champions",
-      "customers": 1001,
-      "avg_recency_days": 32.55,
-      "avg_frequency": 9.86,
-      "avg_hist_revenue": 7738.31,
-      "avg_csat": 3.8,
-      "churn_rate_pct": 18.28
-    },
-    {
-      "cluster_label": "Loyal Growth Mid-Market",
+      "cluster_label": "Occasional Buyers",
       "customers": 2286,
       "avg_recency_days": 48.96,
       "avg_frequency": 2.55,
       "avg_hist_revenue": 1154.24,
-      "avg_csat": 3.8,
       "churn_rate_pct": 58.97
+    },
+    {
+      "cluster_label": "Regular Buyers",
+      "customers": 1001,
+      "avg_recency_days": 32.55,
+      "avg_frequency": 9.86,
+      "avg_hist_revenue": 7738.31,
+      "churn_rate_pct": 18.28
+    },
+    {
+      "cluster_label": "Top Wholesale Buyers",
+      "customers": 22,
+      "avg_recency_days": 3.27,
+      "avg_frequency": 82.41,
+      "avg_hist_revenue": 117083.48,
+      "churn_rate_pct": 4.55
     }
   ]
 }

@@ -64,36 +64,23 @@ class AnalyticsPredictor:
     ) -> tuple[list[str], str]:
         """Generate explainable risk flags and prescriptive retention recommendations."""
         flags: list[str] = []
-        if float(row.get("avg_csat", 5.0)) < 3.2:
-            flags.append("Low CSAT (< 3.2/5.0)")
         if float(row.get("recency_days", 0.0)) > 75.0:
             flags.append("Elevated Inactivity (> 75 days)")
-        if float(row.get("escalation_rate", 0.0)) > 0.25:
-            flags.append("High Support Escalation Rate")
-        if str(row.get("contract_type", "")) == "Monthly":
-            flags.append("Flexible Monthly Contract Exposure")
+        if float(row.get("return_rate", 0.0)) > 0.25:
+            flags.append("High Share of Returned Orders")
         if float(row.get("spend_momentum_ratio", 1.0)) < 0.65:
             flags.append("Declining 90-Day Spend Momentum")
         if not flags:
-            flags.append("Healthy Engagement Profile")
+            flags.append("No Warning Signals")
 
         if prob >= 0.65:
-            action = (
-                "Immediate Executive Outreach: Assign dedicated CSM, resolve open tickets, "
-                "and propose a 15% Annual Contract lock-in incentive."
-            )
+            action = "Priority win-back: contact the customer directly with a targeted offer."
         elif prob >= 0.35:
-            action = (
-                "Proactive Retention Campaign: Schedule Quarterly Business Review (QBR) and "
-                "offer bundle loyalty discount."
-            )
-        elif persona == "Enterprise Champions":
-            action = (
-                "Expansion & Upsell Playbook: Pitch Security Suites / Analytics Modules "
-                "cross-sell and executive advisory board invite."
-            )
+            action = "Retention campaign: send a reminder or loyalty discount."
+        elif persona == "Top Wholesale Buyers":
+            action = "Protect and grow: offer volume pricing and early access to new lines."
         else:
-            action = "Maintain Automated Lifecycle Nurturing & Usage Milestones."
+            action = "Keep in regular marketing."
         return flags[:3], action
 
     def predict_churn(self, payload: dict[str, Any]) -> dict[str, Any]:

@@ -58,7 +58,6 @@ def load_dashboard_data() -> dict[str, Any]:
         "regions": pd.read_csv(pdir / "regions.csv"),
         "c360": pd.read_csv(pdir / "customer_360.csv"),
         "macro": pd.read_csv(pdir / "macro_indicators.csv"),
-        "competitors": pd.read_csv(pdir / "competitor_benchmarks.csv"),
         "dq_report": json.loads((pdir / "data_quality_report.json").read_text(encoding="utf-8")),
         "registry": json.loads((mdir / "model_registry.json").read_text(encoding="utf-8")),
     }
@@ -165,21 +164,24 @@ def main() -> None:
         total_rev = filtered_orders["gross_revenue_usd"].sum()
         total_prof = filtered_orders["net_profit_usd"].sum()
         margin_pct = (total_prof / total_rev * 100.0) if total_rev > 0 else 0.0
-        avg_csat = filtered_c360["avg_csat"].mean() if len(filtered_c360) else 0.0
+        return_pct = (
+            (filtered_orders["order_status"] == "Returned").mean() * 100.0
+            if len(filtered_orders) else 0.0
+        )
         churn_pct = filtered_c360["is_churned"].mean() * 100.0 if len(filtered_c360) else 0.0
         fwd_clv = filtered_c360["next_12m_revenue_usd"].sum()
 
         k1, k2, k3, k4, k5, k6 = st.columns(6)
         k1.metric("Gross Revenue", f"${total_rev / 1e6:.2f}M", f"{len(filtered_orders):,} orders")
-        k2.metric("Net Profit", f"${total_prof / 1e6:.2f}M", f"{margin_pct:.1f}% margin")
+        k2.metric("Net Revenue", f"${total_prof / 1e6:.2f}M", f"{margin_pct:.1f}% margin")
         k3.metric(
             "Active Accounts",
             f"{len(filtered_c360):,}",
             f"{filtered_c360['order_frequency'].mean():.1f} avg orders",
         )
-        k4.metric("Avg CSAT", f"{avg_csat:.2f} / 5.0", "Target >= 4.0")
+        k4.metric("Orders with Returns", f"{return_pct:.1f}%")
         k5.metric("Churn Rate", f"{churn_pct:.1f}%", "Forward 6M Cohort")
-        k6.metric("Projected 12M CLV", f"${fwd_clv / 1e6:.2f}M", "ML Forecast Portfolio")
+        k6.metric("Next 12M Revenue", f"${fwd_clv / 1e6:.2f}M", "Actual, after cutoff")
 
         col_l, col_r = st.columns([1.4, 1.0])
         with col_l:
@@ -203,7 +205,7 @@ def main() -> None:
                 go.Scatter(
                     x=monthly["order_month"],
                     y=monthly["Profit"],
-                    name="Net Profit",
+                    name="Net Revenue",
                     line=dict(color="#10B981", width=2.2),
                 )
             )
@@ -241,7 +243,7 @@ def main() -> None:
                 color="Profit",
                 orientation="h",
                 color_continuous_scale="Tealgrn",
-                title="Category Revenue & Net Profit Comparison",
+                title="Category Revenue & Net Revenue Comparison",
             )
             fig_cat.update_layout(template="plotly_white", height=380)
             st.plotly_chart(fig_cat, width="stretch")
@@ -283,13 +285,8 @@ def main() -> None:
             fig_geo_bar.update_layout(template="plotly_white", height=410)
             st.plotly_chart(fig_geo_bar, width="stretch")
 
-        m_col1, m_col2 = st.columns(2)
-        with m_col1:
-            st.subheader("External Macroeconomic & FX Feed (REST API)")
-            st.dataframe(data["macro"], width="stretch", hide_index=True)
-        with m_col2:
-            st.subheader("Competitive Price Benchmarks (BeautifulSoup Scraper)")
-            st.dataframe(data["competitors"], width="stretch", hide_index=True)
+        st.subheader("External Macroeconomic & FX Feed (REST API)")
+        st.dataframe(data["macro"], width="stretch", hide_index=True)
 
     with tab3:
         c_left, c_right = st.columns(2)
@@ -300,7 +297,7 @@ def main() -> None:
                     x="pca_1",
                     y="pca_2",
                     color="cluster_label",
-                    hover_data=["customer_code", "segment", "hist_total_revenue_usd", "avg_csat"],
+                    hover_data=["customer_code", "segment", "hist_total_revenue_usd"],
                     color_discrete_sequence=["#10B981", "#06B6D4", "#EF4444", "#F59E0B"],
                     title="2D PCA Behavioral Customer Segmentation",
                     opacity=0.72,
@@ -309,21 +306,19 @@ def main() -> None:
                 st.plotly_chart(fig_pca, width="stretch")
 
         with c_right:
-            contract_churn = (
-                filtered_c360.groupby(["contract_type", "segment"])["is_churned"]
+            segment_churn = (
+                filtered_c360.groupby("segment")["is_churned"]
                 .mean()
                 .mul(100)
                 .reset_index()
                 .rename(columns={"is_churned": "Churn Rate (%)"})
             )
             fig_cc = px.bar(
-                contract_churn,
-                x="contract_type",
+                segment_churn,
+                x="segment",
                 y="Churn Rate (%)",
-                color="segment",
-                barmode="group",
                 color_discrete_sequence=COLOR_SEQUENCE,
-                title="Churn Rate by Contract Commitment & Segment",
+                title="Churn Rate by Customer Segment",
             )
             fig_cc.update_layout(template="plotly_white", height=410)
             st.plotly_chart(fig_cc, width="stretch")
@@ -331,17 +326,15 @@ def main() -> None:
         st.subheader("High-Priority At-Risk Accounts Watchlist")
         watchlist = (
             filtered_c360[
-                (filtered_c360["avg_csat"] < 3.3) | (filtered_c360["recency_days"] > 90)
+                filtered_c360["recency_days"] > 90
             ][
                 [
                     "customer_code",
                     "segment",
-                    "contract_type",
                     "macro_region",
                     "recency_days",
                     "hist_total_revenue_usd",
-                    "avg_csat",
-                    "escalation_rate",
+                    "return_rate",
                     "cluster_label",
                 ]
             ]
@@ -365,7 +358,6 @@ def main() -> None:
         with st.form("simulator_form"):
             fc1, fc2, fc3, fc4 = st.columns(4)
             segment = fc1.selectbox("Segment", ["Enterprise", "Mid-Market", "SMB"])
-            contract_type = fc1.selectbox("Contract Type", ["2-Year", "Annual", "Monthly"])
             macro_region = fc1.selectbox("Macro-Region", all_regions)
             primary_cat = fc1.selectbox("Primary Category", all_cats)
 
@@ -378,14 +370,11 @@ def main() -> None:
                 "Recent 90-Day Revenue ($)", 0.0, 100000.0, 3600.0, step=250.0
             )
 
-            avg_csat = fc3.slider("Avg CSAT Score (1–5)", 1.0, 5.0, 4.3, step=0.05)
-            tickets_cnt = fc3.slider("Support Tickets", 0, 20, 2)
-            escalation_rate = fc3.slider("Escalation Rate", 0.0, 1.0, 0.05, step=0.05)
-            avg_deliv = fc3.slider("Avg Delivery Days", 1.0, 25.0, 3.5, step=0.5)
+            tickets_cnt = fc3.slider("Cancellation Invoices", 0, 20, 1)
+            return_rate = fc3.slider("Share of Orders Returned", 0.0, 1.0, 0.10, step=0.05)
 
             tenure_days = fc4.slider("Account Tenure (Days)", 30, 1000, 420)
             gdp_growth = fc4.slider("Market GDP Growth (%)", -2.0, 10.0, 2.8, step=0.1)
-            comp_idx = fc4.slider("Competitor Price Index", 0.85, 1.25, 1.00, step=0.01)
             submitted = st.form_submit_button("Run ML Decision Prediction", type="primary")
 
         payload = {
@@ -397,20 +386,11 @@ def main() -> None:
             "avg_order_value_usd": float(hist_rev / max(order_frequency, 1)),
             "recent_90d_revenue_usd": float(recent_90d),
             "spend_momentum_ratio": float(recent_90d / ((hist_rev / 4.0) + 100.0)),
-            "avg_discount_pct": 0.08,
-            "avg_delivery_days": float(avg_deliv),
-            "return_rate": 0.02,
+            "return_rate": float(return_rate),
             "support_tickets_count": int(tickets_cnt),
-            "avg_resolution_hours": 10.0 + escalation_rate * 25.0,
-            "avg_csat": float(avg_csat),
-            "avg_nps": max(0.0, min(10.0, (avg_csat - 1.0) * 2.5)),
-            "escalation_rate": float(escalation_rate),
             "gdp_growth_pct": float(gdp_growth),
             "fx_rate_to_usd": 1.0,
-            "competitor_price_index": float(comp_idx),
             "segment": segment,
-            "contract_type": contract_type,
-            "acquisition_channel": "Direct Sales",
             "macro_region": macro_region,
             "primary_category": primary_cat,
         }

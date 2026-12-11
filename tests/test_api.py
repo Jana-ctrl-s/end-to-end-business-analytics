@@ -58,7 +58,7 @@ def test_api_prediction_endpoints_and_validation(sample_customer_payload: dict[s
         assert r_batch.json()["count"] == 2
 
         bad_payload = dict(sample_customer_payload)
-        bad_payload["avg_csat"] = 99.0
+        bad_payload["return_rate"] = 99.0
         r_bad = client.post("/api/v1/predict/churn", json=bad_payload)
         assert r_bad.status_code == 422
 

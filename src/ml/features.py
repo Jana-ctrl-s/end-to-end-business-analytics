@@ -16,23 +16,14 @@ CLASSIFICATION_NUM_FEATURES: list[str] = [
     "avg_order_value_usd",
     "recent_90d_revenue_usd",
     "spend_momentum_ratio",
-    "avg_discount_pct",
-    "avg_delivery_days",
     "return_rate",
     "support_tickets_count",
-    "avg_resolution_hours",
-    "avg_csat",
-    "avg_nps",
-    "escalation_rate",
     "gdp_growth_pct",
     "fx_rate_to_usd",
-    "competitor_price_index",
 ]
 
 CLASSIFICATION_CAT_FEATURES: list[str] = [
     "segment",
-    "contract_type",
-    "acquisition_channel",
     "macro_region",
     "primary_category",
 ]
@@ -44,7 +35,6 @@ CLUSTERING_FEATURES: list[str] = [
     "recency_days",
     "order_frequency",
     "log_hist_revenue",
-    "avg_csat",
     "support_tickets_count",
 ]
 
@@ -97,29 +87,16 @@ def derive_persona_map(df: pd.DataFrame, labels: np.ndarray) -> dict[int, str]:
     remaining = set(centroids.index.tolist())
     persona_map: dict[int, str] = {}
 
-    # 1. At-Risk High-Friction: lowest CSAT & highest support friction
-    friction_score = centroids["support_tickets_count"] - (centroids["avg_csat"] * 2.0)
-    at_risk_id = int(friction_score.loc[list(remaining)].idxmax())
-    persona_map[at_risk_id] = "At-Risk High-Friction"
-    remaining.remove(at_risk_id)
+    def _take(column: str, name: str) -> None:
+        cid = int(centroids[column].loc[sorted(remaining)].idxmax())
+        persona_map[cid] = name
+        remaining.remove(cid)
 
-    # 2. Enterprise Champions: highest revenue + frequency & low recency
-    champ_score = (
-        centroids["log_hist_revenue"]
-        + centroids["order_frequency"] * 0.25
-        - centroids["recency_days"] * 0.02
-    )
-    champ_id = int(champ_score.loc[list(remaining)].idxmax())
-    persona_map[champ_id] = "Enterprise Champions"
-    remaining.remove(champ_id)
-
-    # 3. Dormant Price-Sensitive: highest recency among remaining
-    dormant_id = int(centroids["recency_days"].loc[list(remaining)].idxmax())
-    persona_map[dormant_id] = "Dormant Price-Sensitive"
-    remaining.remove(dormant_id)
-
-    # 4. Loyal Growth Mid-Market: remaining active mid-tier cluster
+    # Names describe only observed purchasing behaviour
+    _take("log_hist_revenue", "Top Wholesale Buyers")
+    _take("recency_days", "Lapsed Buyers")
+    _take("log_hist_revenue", "Regular Buyers")
     for rem_id in remaining:
-        persona_map[int(rem_id)] = "Loyal Growth Mid-Market"
+        persona_map[int(rem_id)] = "Occasional Buyers"
 
     return persona_map

@@ -34,10 +34,10 @@ def test_features_and_persona_mapping(c360_df: pd.DataFrame) -> None:
     labels = np.array([i % 4 for i in range(40)])
     pmap = derive_persona_map(c360_df.head(40), labels)
     assert set(pmap.values()) == {
-        "At-Risk High-Friction",
-        "Enterprise Champions",
-        "Dormant Price-Sensitive",
-        "Loyal Growth Mid-Market",
+        "Occasional Buyers",
+        "Top Wholesale Buyers",
+        "Lapsed Buyers",
+        "Regular Buyers",
     }
 
 
@@ -69,7 +69,7 @@ def test_predictor_single_and_batch_inference(sample_customer_payload: dict[str,
     assert len(c360_res["top_risk_drivers"]) >= 1
 
     med_payload = dict(sample_customer_payload)
-    med_payload.update({"recency_days": 85.0, "avg_csat": 3.0, "contract_type": "Monthly"})
+    med_payload.update({"recency_days": 85.0})
     med_res = predictor.predict_customer_360(med_payload)
     assert med_res["risk_tier"] in {"Medium Risk", "High Risk", "Low Risk"}
 
@@ -77,9 +77,6 @@ def test_predictor_single_and_batch_inference(sample_customer_payload: dict[str,
     risky_payload.update(
         {
             "recency_days": 140.0,
-            "avg_csat": 1.9,
-            "escalation_rate": 0.65,
-            "contract_type": "Monthly",
             "spend_momentum_ratio": 0.25,
         }
     )

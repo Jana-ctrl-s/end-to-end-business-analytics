@@ -30,10 +30,10 @@
      "balanced"
     ]
    },
-   "default_cv": 0.7571,
-   "best_cv": 0.7586,
+   "default_cv": 0.7554,
+   "best_cv": 0.7574,
    "best_params": {
-    "C": 0.4642,
+    "C": 46.4159,
     "class_weight": null
    },
    "trials": [
@@ -42,216 +42,216 @@
       "C": 0.001,
       "class_weight": null
      },
-     "mean": 0.7564,
-     "std": 0.0071
+     "mean": 0.7572,
+     "std": 0.0088
     },
     {
      "params": {
       "C": 0.001,
       "class_weight": "balanced"
      },
-     "mean": 0.739,
-     "std": 0.0141
+     "mean": 0.738,
+     "std": 0.0109
     },
     {
      "params": {
       "C": 0.0022,
       "class_weight": null
      },
-     "mean": 0.7522,
-     "std": 0.0084
+     "mean": 0.7538,
+     "std": 0.0109
     },
     {
      "params": {
       "C": 0.0022,
+      "class_weight": "balanced"
+     },
+     "mean": 0.7375,
+     "std": 0.0105
+    },
+    {
+     "params": {
+      "C": 0.0046,
+      "class_weight": null
+     },
+     "mean": 0.7493,
+     "std": 0.009
+    },
+    {
+     "params": {
+      "C": 0.0046,
+      "class_weight": "balanced"
+     },
+     "mean": 0.7355,
+     "std": 0.0122
+    },
+    {
+     "params": {
+      "C": 0.01,
+      "class_weight": null
+     },
+     "mean": 0.7511,
+     "std": 0.01
+    },
+    {
+     "params": {
+      "C": 0.01,
+      "class_weight": "balanced"
+     },
+     "mean": 0.7382,
+     "std": 0.0119
+    },
+    {
+     "params": {
+      "C": 0.0215,
+      "class_weight": null
+     },
+     "mean": 0.7529,
+     "std": 0.0095
+    },
+    {
+     "params": {
+      "C": 0.0215,
+      "class_weight": "balanced"
+     },
+     "mean": 0.7414,
+     "std": 0.0145
+    },
+    {
+     "params": {
+      "C": 0.0464,
+      "class_weight": null
+     },
+     "mean": 0.7548,
+     "std": 0.0085
+    },
+    {
+     "params": {
+      "C": 0.0464,
       "class_weight": "balanced"
      },
      "mean": 0.7431,
-     "std": 0.0127
-    },
-    {
-     "params": {
-      "C": 0.0046,
-      "class_weight": null
-     },
-     "mean": 0.7533,
-     "std": 0.0089
-    },
-    {
-     "params": {
-      "C": 0.0046,
-      "class_weight": "balanced"
-     },
-     "mean": 0.7418,
-     "std": 0.0131
-    },
-    {
-     "params": {
-      "C": 0.01,
-      "class_weight": null
-     },
-     "mean": 0.7556,
-     "std": 0.0074
-    },
-    {
-     "params": {
-      "C": 0.01,
-      "class_weight": "balanced"
-     },
-     "mean": 0.7413,
-     "std": 0.0156
-    },
-    {
-     "params": {
-      "C": 0.0215,
-      "class_weight": null
-     },
-     "mean": 0.7551,
-     "std": 0.0075
-    },
-    {
-     "params": {
-      "C": 0.0215,
-      "class_weight": "balanced"
-     },
-     "mean": 0.7426,
      "std": 0.0161
     },
     {
      "params": {
-      "C": 0.0464,
-      "class_weight": null
-     },
-     "mean": 0.7549,
-     "std": 0.0093
-    },
-    {
-     "params": {
-      "C": 0.0464,
-      "class_weight": "balanced"
-     },
-     "mean": 0.7442,
-     "std": 0.0145
-    },
-    {
-     "params": {
       "C": 0.1,
       "class_weight": null
      },
-     "mean": 0.7572,
-     "std": 0.0088
+     "mean": 0.7562,
+     "std": 0.0081
     },
     {
      "params": {
       "C": 0.1,
       "class_weight": "balanced"
      },
-     "mean": 0.7436,
-     "std": 0.0139
+     "mean": 0.7448,
+     "std": 0.0159
     },
     {
      "params": {
       "C": 0.2154,
       "class_weight": null
      },
-     "mean": 0.7573,
-     "std": 0.0091
+     "mean": 0.7565,
+     "std": 0.0098
     },
     {
      "params": {
       "C": 0.2154,
       "class_weight": "balanced"
      },
-     "mean": 0.7449,
-     "std": 0.0145
+     "mean": 0.746,
+     "std": 0.0168
     },
     {
      "params": {
       "C": 0.4642,
       "class_weight": null
      },
-     "mean": 0.7586,
-     "std": 0.0086
+     "mean": 0.7568,
+     "std": 0.0098
     },
     {
      "params": {
       "C": 0.4642,
       "class_weight": "balanced"
      },
-     "mean": 0.7434,
-     "std": 0.0151
+     "mean": 0.744,
+     "std": 0.0175
     },
     {
      "params": {
       "C": 1.0,
       "class_weight": null
      },
-     "mean": 0.7571,
-     "std": 0.0101
+     "mean": 0.7554,
+     "std": 0.0119
     },
     {
      "params": {
       "C": 1.0,
       "class_weight": "balanced"
      },
-     "mean": 0.7446,
-     "std": 0.015
+     "mean": 0.7443,
+     "std": 0.0168
     },
     {
      "params": {
       "C": 2.1544,
+      "class_weight": null
+     },
+     "mean": 0.7557,
+     "std": 0.0119
+    },
+    {
+     "params": {
+      "C": 2.1544,
+      "class_weight": "balanced"
+     },
+     "mean": 0.7447,
+     "std": 0.0177
+    },
+    {
+     "params": {
+      "C": 4.6416,
+      "class_weight": null
+     },
+     "mean": 0.7564,
+     "std": 0.0107
+    },
+    {
+     "params": {
+      "C": 4.6416,
+      "class_weight": "balanced"
+     },
+     "mean": 0.7443,
+     "std": 0.0181
+    },
+    {
+     "params": {
+      "C": 10.0,
       "class_weight": null
      },
      "mean": 0.7566,
-     "std": 0.0103
-    },
-    {
-     "params": {
-      "C": 2.1544,
-      "class_weight": "balanced"
-     },
-     "mean": 0.7445,
-     "std": 0.0152
-    },
-    {
-     "params": {
-      "C": 4.6416,
-      "class_weight": null
-     },
-     "mean": 0.757,
-     "std": 0.0102
-    },
-    {
-     "params": {
-      "C": 4.6416,
-      "class_weight": "balanced"
-     },
-     "mean": 0.7451,
-     "std": 0.0149
-    },
-    {
-     "params": {
-      "C": 10.0,
-      "class_weight": null
-     },
-     "mean": 0.757,
-     "std": 0.0102
+     "std": 0.0116
     },
     {
      "params": {
       "C": 10.0,
       "class_weight": "balanced"
      },
-     "mean": 0.7454,
-     "std": 0.0144
+     "mean": 0.7444,
+     "std": 0.0179
     },
     {
      "params": {
       "C": 21.5443,
       "class_weight": null
      },
-     "mean": 0.7565,
-     "std": 0.0102
+     "mean": 0.7571,
+     "std": 0.0107
     },
     {
      "params": {
@@ -259,39 +259,39 @@
       "class_weight": "balanced"
      },
      "mean": 0.745,
-     "std": 0.0154
+     "std": 0.0176
     },
     {
      "params": {
       "C": 46.4159,
       "class_weight": null
      },
-     "mean": 0.7567,
-     "std": 0.0102
+     "mean": 0.7574,
+     "std": 0.0098
     },
     {
      "params": {
       "C": 46.4159,
       "class_weight": "balanced"
      },
-     "mean": 0.7446,
-     "std": 0.0158
+     "mean": 0.7445,
+     "std": 0.0174
     },
     {
      "params": {
       "C": 100.0,
       "class_weight": null
      },
-     "mean": 0.7567,
-     "std": 0.0102
+     "mean": 0.7572,
+     "std": 0.0105
     },
     {
      "params": {
       "C": 100.0,
       "class_weight": "balanced"
      },
-     "mean": 0.7454,
-     "std": 0.0158
+     "mean": 0.7447,
+     "std": 0.0169
     }
    ]
   },
@@ -337,12 +337,12 @@
      "balanced"
     ]
    },
-   "default_cv": 0.7306,
-   "best_cv": 0.7574,
+   "default_cv": 0.7261,
+   "best_cv": 0.7593,
    "best_params": {
-    "n_estimators": 600,
-    "min_samples_leaf": 6,
-    "max_features": null,
+    "n_estimators": 100,
+    "min_samples_leaf": 3,
+    "max_features": "log2",
     "max_depth": 5,
     "class_weight": null
    },
@@ -355,8 +355,8 @@
       "max_depth": 6,
       "class_weight": "balanced"
      },
-     "mean": 0.7503,
-     "std": 0.0124
+     "mean": 0.7474,
+     "std": 0.0106
     },
     {
      "params": {
@@ -366,8 +366,8 @@
       "max_depth": null,
       "class_weight": null
      },
-     "mean": 0.7329,
-     "std": 0.0097
+     "mean": 0.7318,
+     "std": 0.0072
     },
     {
      "params": {
@@ -377,8 +377,8 @@
       "max_depth": 5,
       "class_weight": null
      },
-     "mean": 0.7564,
-     "std": 0.0144
+     "mean": 0.7593,
+     "std": 0.0159
     },
     {
      "params": {
@@ -388,8 +388,8 @@
       "max_depth": 4,
       "class_weight": "balanced"
      },
-     "mean": 0.7457,
-     "std": 0.0142
+     "mean": 0.7462,
+     "std": 0.0148
     },
     {
      "params": {
@@ -399,8 +399,8 @@
       "max_depth": 10,
       "class_weight": "balanced"
      },
-     "mean": 0.7424,
-     "std": 0.0101
+     "mean": 0.7451,
+     "std": 0.0111
     },
     {
      "params": {
@@ -410,8 +410,8 @@
       "max_depth": 3,
       "class_weight": "balanced"
      },
-     "mean": 0.7434,
-     "std": 0.0155
+     "mean": 0.7431,
+     "std": 0.0139
     },
     {
      "params": {
@@ -421,8 +421,8 @@
       "max_depth": 14,
       "class_weight": null
      },
-     "mean": 0.7484,
-     "std": 0.0112
+     "mean": 0.7488,
+     "std": 0.0138
     },
     {
      "params": {
@@ -432,8 +432,8 @@
       "max_depth": 14,
       "class_weight": "balanced"
      },
-     "mean": 0.7412,
-     "std": 0.0137
+     "mean": 0.7418,
+     "std": 0.0142
     },
     {
      "params": {
@@ -443,8 +443,8 @@
       "max_depth": 4,
       "class_weight": "balanced"
      },
-     "mean": 0.7493,
-     "std": 0.015
+     "mean": 0.7473,
+     "std": 0.0165
     },
     {
      "params": {
@@ -454,8 +454,8 @@
       "max_depth": 6,
       "class_weight": "balanced"
      },
-     "mean": 0.743,
-     "std": 0.0162
+     "mean": 0.7443,
+     "std": 0.0137
     },
     {
      "params": {
@@ -465,8 +465,8 @@
       "max_depth": 5,
       "class_weight": "balanced"
      },
-     "mean": 0.7484,
-     "std": 0.017
+     "mean": 0.7479,
+     "std": 0.0165
     },
     {
      "params": {
@@ -477,7 +477,7 @@
       "class_weight": null
      },
      "mean": 0.7489,
-     "std": 0.0116
+     "std": 0.0115
     },
     {
      "params": {
@@ -487,8 +487,8 @@
       "max_depth": 5,
       "class_weight": null
      },
-     "mean": 0.7574,
-     "std": 0.0151
+     "mean": 0.7578,
+     "std": 0.0157
     },
     {
      "params": {
@@ -498,8 +498,8 @@
       "max_depth": 14,
       "class_weight": "balanced"
      },
-     "mean": 0.7437,
-     "std": 0.017
+     "mean": 0.7404,
+     "std": 0.0165
     },
     {
      "params": {
@@ -509,8 +509,8 @@
       "max_depth": 6,
       "class_weight": "balanced"
      },
-     "mean": 0.7487,
-     "std": 0.0121
+     "mean": 0.7472,
+     "std": 0.0133
     },
     {
      "params": {
@@ -520,8 +520,8 @@
       "max_depth": 14,
       "class_weight": "balanced"
      },
-     "mean": 0.7428,
-     "std": 0.0144
+     "mean": 0.7416,
+     "std": 0.0161
     },
     {
      "params": {
@@ -531,8 +531,8 @@
       "max_depth": 4,
       "class_weight": "balanced"
      },
-     "mean": 0.7482,
-     "std": 0.0168
+     "mean": 0.7478,
+     "std": 0.0176
     },
     {
      "params": {
@@ -542,8 +542,8 @@
       "max_depth": null,
       "class_weight": null
      },
-     "mean": 0.7493,
-     "std": 0.0065
+     "mean": 0.7455,
+     "std": 0.0137
     },
     {
      "params": {
@@ -553,8 +553,8 @@
       "max_depth": null,
       "class_weight": null
      },
-     "mean": 0.7285,
-     "std": 0.0081
+     "mean": 0.7267,
+     "std": 0.0073
     },
     {
      "params": {
@@ -564,8 +564,8 @@
       "max_depth": 4,
       "class_weight": null
      },
-     "mean": 0.7541,
-     "std": 0.0151
+     "mean": 0.7548,
+     "std": 0.013
     },
     {
      "params": {
@@ -575,8 +575,8 @@
       "max_depth": 5,
       "class_weight": null
      },
-     "mean": 0.7556,
-     "std": 0.0177
+     "mean": 0.754,
+     "std": 0.0186
     },
     {
      "params": {
@@ -586,8 +586,8 @@
       "max_depth": 5,
       "class_weight": null
      },
-     "mean": 0.7525,
-     "std": 0.0179
+     "mean": 0.753,
+     "std": 0.0186
     },
     {
      "params": {
@@ -597,8 +597,8 @@
       "max_depth": 3,
       "class_weight": null
      },
-     "mean": 0.7551,
-     "std": 0.0124
+     "mean": 0.7556,
+     "std": 0.0114
     },
     {
      "params": {
@@ -608,8 +608,8 @@
       "max_depth": 5,
       "class_weight": null
      },
-     "mean": 0.752,
-     "std": 0.0154
+     "mean": 0.7502,
+     "std": 0.0157
     },
     {
      "params": {
@@ -619,8 +619,8 @@
       "max_depth": 4,
       "class_weight": "balanced"
      },
-     "mean": 0.7428,
-     "std": 0.0132
+     "mean": 0.7437,
+     "std": 0.0128
     },
     {
      "params": {
@@ -630,8 +630,8 @@
       "max_depth": null,
       "class_weight": null
      },
-     "mean": 0.7497,
-     "std": 0.0178
+     "mean": 0.7481,
+     "std": 0.0171
     },
     {
      "params": {
@@ -641,8 +641,8 @@
       "max_depth": 5,
       "class_weight": "balanced"
      },
-     "mean": 0.7401,
-     "std": 0.0123
+     "mean": 0.74,
+     "std": 0.0125
     },
     {
      "params": {
@@ -652,8 +652,8 @@
       "max_depth": 14,
       "class_weight": null
      },
-     "mean": 0.7524,
-     "std": 0.0068
+     "mean": 0.7497,
+     "std": 0.0131
     },
     {
      "params": {
@@ -663,8 +663,8 @@
       "max_depth": 3,
       "class_weight": "balanced"
      },
-     "mean": 0.7478,
-     "std": 0.0187
+     "mean": 0.7477,
+     "std": 0.0186
     },
     {
      "params": {
@@ -674,8 +674,8 @@
       "max_depth": 4,
       "class_weight": "balanced"
      },
-     "mean": 0.751,
-     "std": 0.0149
+     "mean": 0.7492,
+     "std": 0.017
     },
     {
      "params": {
@@ -685,8 +685,8 @@
       "max_depth": 8,
       "class_weight": null
      },
-     "mean": 0.7542,
-     "std": 0.0178
+     "mean": 0.7512,
+     "std": 0.0162
     },
     {
      "params": {
@@ -696,8 +696,8 @@
       "max_depth": 3,
       "class_weight": "balanced"
      },
-     "mean": 0.7513,
-     "std": 0.015
+     "mean": 0.7491,
+     "std": 0.0184
     },
     {
      "params": {
@@ -707,8 +707,8 @@
       "max_depth": 8,
       "class_weight": null
      },
-     "mean": 0.7522,
-     "std": 0.0167
+     "mean": 0.753,
+     "std": 0.0159
     },
     {
      "params": {
@@ -718,8 +718,8 @@
       "max_depth": 10,
       "class_weight": null
      },
-     "mean": 0.7555,
-     "std": 0.0137
+     "mean": 0.7512,
+     "std": 0.0105
     },
     {
      "params": {
@@ -729,8 +729,8 @@
       "max_depth": 14,
       "class_weight": "balanced"
      },
-     "mean": 0.7449,
-     "std": 0.0122
+     "mean": 0.7412,
+     "std": 0.0165
     },
     {
      "params": {
@@ -740,8 +740,8 @@
       "max_depth": 6,
       "class_weight": "balanced"
      },
-     "mean": 0.7439,
-     "std": 0.0179
+     "mean": 0.7435,
+     "std": 0.0123
     },
     {
      "params": {
@@ -751,8 +751,8 @@
       "max_depth": 10,
       "class_weight": null
      },
-     "mean": 0.7537,
-     "std": 0.0149
+     "mean": 0.7532,
+     "std": 0.0178
     },
     {
      "params": {
@@ -763,7 +763,7 @@
       "class_weight": null
      },
      "mean": 0.7516,
-     "std": 0.0193
+     "std": 0.0171
     },
     {
      "params": {
@@ -773,8 +773,8 @@
       "max_depth": 5,
       "class_weight": "balanced"
      },
-     "mean": 0.7486,
-     "std": 0.0146
+     "mean": 0.7436,
+     "std": 0.0139
     },
     {
      "params": {
@@ -784,7 +784,7 @@
       "max_depth": 8,
       "class_weight": "balanced"
      },
-     "mean": 0.7437,
+     "mean": 0.7465,
      "std": 0.0125
     },
     {
@@ -795,8 +795,8 @@
       "max_depth": 6,
       "class_weight": "balanced"
      },
-     "mean": 0.7445,
-     "std": 0.0185
+     "mean": 0.7441,
+     "std": 0.0146
     },
     {
      "params": {
@@ -806,8 +806,8 @@
       "max_depth": 5,
       "class_weight": "balanced"
      },
-     "mean": 0.751,
-     "std": 0.0149
+     "mean": 0.7508,
+     "std": 0.0145
     },
     {
      "params": {
@@ -817,8 +817,8 @@
       "max_depth": 10,
       "class_weight": null
      },
-     "mean": 0.7554,
-     "std": 0.0158
+     "mean": 0.7521,
+     "std": 0.0149
     },
     {
      "params": {
@@ -828,8 +828,8 @@
       "max_depth": 8,
       "class_weight": null
      },
-     "mean": 0.7521,
-     "std": 0.0157
+     "mean": 0.7553,
+     "std": 0.0142
     },
     {
      "params": {
@@ -839,8 +839,8 @@
       "max_depth": 5,
       "class_weight": null
      },
-     "mean": 0.7529,
-     "std": 0.0181
+     "mean": 0.7533,
+     "std": 0.0182
     },
     {
      "params": {
@@ -850,8 +850,8 @@
       "max_depth": 4,
       "class_weight": null
      },
-     "mean": 0.7525,
-     "std": 0.0173
+     "mean": 0.7502,
+     "std": 0.0152
     },
     {
      "params": {
@@ -861,8 +861,8 @@
       "max_depth": null,
       "class_weight": null
      },
-     "mean": 0.7445,
-     "std": 0.0116
+     "mean": 0.7438,
+     "std": 0.0145
     },
     {
      "params": {
@@ -872,8 +872,8 @@
       "max_depth": 10,
       "class_weight": null
      },
-     "mean": 0.7552,
-     "std": 0.018
+     "mean": 0.7537,
+     "std": 0.0179
     },
     {
      "params": {
@@ -883,8 +883,8 @@
       "max_depth": 14,
       "class_weight": "balanced"
      },
-     "mean": 0.7422,
-     "std": 0.0102
+     "mean": 0.7444,
+     "std": 0.0112
     },
     {
      "params": {
@@ -894,8 +894,8 @@
       "max_depth": 4,
       "class_weight": "balanced"
      },
-     "mean": 0.7485,
-     "std": 0.0158
+     "mean": 0.7454,
+     "std": 0.0157
     },
     {
      "params": {
@@ -905,8 +905,8 @@
       "max_depth": 4,
       "class_weight": null
      },
-     "mean": 0.7535,
-     "std": 0.0177
+     "mean": 0.7527,
+     "std": 0.0174
     },
     {
      "params": {
@@ -916,8 +916,8 @@
       "max_depth": null,
       "class_weight": "balanced"
      },
-     "mean": 0.7398,
-     "std": 0.0135
+     "mean": 0.7394,
+     "std": 0.0121
     },
     {
      "params": {
@@ -927,8 +927,8 @@
       "max_depth": 4,
       "class_weight": "balanced"
      },
-     "mean": 0.7385,
-     "std": 0.0124
+     "mean": 0.7402,
+     "std": 0.0127
     },
     {
      "params": {
@@ -938,8 +938,8 @@
       "max_depth": 14,
       "class_weight": "balanced"
      },
-     "mean": 0.7342,
-     "std": 0.0103
+     "mean": 0.7343,
+     "std": 0.0106
     },
     {
      "params": {
@@ -949,8 +949,8 @@
       "max_depth": 14,
       "class_weight": "balanced"
      },
-     "mean": 0.7427,
-     "std": 0.0141
+     "mean": 0.7405,
+     "std": 0.0145
     },
     {
      "params": {
@@ -960,8 +960,8 @@
       "max_depth": 14,
       "class_weight": null
      },
-     "mean": 0.7369,
-     "std": 0.0074
+     "mean": 0.7402,
+     "std": 0.0094
     },
     {
      "params": {
@@ -971,8 +971,8 @@
       "max_depth": null,
       "class_weight": null
      },
-     "mean": 0.7302,
-     "std": 0.01
+     "mean": 0.727,
+     "std": 0.0096
     },
     {
      "params": {
@@ -982,8 +982,8 @@
       "max_depth": 14,
       "class_weight": "balanced"
      },
-     "mean": 0.7386,
-     "std": 0.0149
+     "mean": 0.7384,
+     "std": 0.0177
     },
     {
      "params": {
@@ -993,8 +993,8 @@
       "max_depth": 5,
       "class_weight": null
      },
-     "mean": 0.7571,
-     "std": 0.0155
+     "mean": 0.7541,
+     "std": 0.016
     },
     {
      "params": {
@@ -1004,8 +1004,8 @@
       "max_depth": 14,
       "class_weight": null
      },
-     "mean": 0.7456,
-     "std": 0.0121
+     "mean": 0.7429,
+     "std": 0.0103
     }
    ]
   },
@@ -1065,16 +1065,16 @@
      10
     ]
    },
-   "default_cv": 0.7112,
-   "best_cv": 0.7704,
+   "default_cv": 0.7186,
+   "best_cv": 0.7722,
    "best_params": {
-    "subsample": 0.8,
+    "subsample": 0.6,
     "reg_lambda": 1,
     "n_estimators": 50,
-    "min_child_weight": 1,
-    "max_depth": 4,
+    "min_child_weight": 10,
+    "max_depth": 5,
     "learning_rate": 0.005,
-    "colsample_bytree": 0.6
+    "colsample_bytree": 0.8
    },
    "trials": [
     {
@@ -1087,8 +1087,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7008,
-     "std": 0.0041
+     "mean": 0.7045,
+     "std": 0.0101
     },
     {
      "params": {
@@ -1100,8 +1100,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7544,
-     "std": 0.0155
+     "mean": 0.7553,
+     "std": 0.0152
     },
     {
      "params": {
@@ -1113,8 +1113,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7551,
-     "std": 0.0168
+     "mean": 0.7552,
+     "std": 0.0166
     },
     {
      "params": {
@@ -1126,8 +1126,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7325,
-     "std": 0.0148
+     "mean": 0.7381,
+     "std": 0.0105
     },
     {
      "params": {
@@ -1139,8 +1139,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7361,
-     "std": 0.0115
+     "mean": 0.7353,
+     "std": 0.011
     },
     {
      "params": {
@@ -1152,8 +1152,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.6
      },
-     "mean": 0.755,
-     "std": 0.0133
+     "mean": 0.7542,
+     "std": 0.0159
     },
     {
      "params": {
@@ -1165,8 +1165,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7522,
-     "std": 0.0163
+     "mean": 0.755,
+     "std": 0.0172
     },
     {
      "params": {
@@ -1178,8 +1178,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7587,
-     "std": 0.0185
+     "mean": 0.7581,
+     "std": 0.0198
     },
     {
      "params": {
@@ -1191,8 +1191,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7519,
-     "std": 0.0134
+     "mean": 0.751,
+     "std": 0.014
     },
     {
      "params": {
@@ -1204,8 +1204,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7203,
-     "std": 0.0142
+     "mean": 0.7209,
+     "std": 0.0105
     },
     {
      "params": {
@@ -1217,8 +1217,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7489,
-     "std": 0.0178
+     "mean": 0.748,
+     "std": 0.0149
     },
     {
      "params": {
@@ -1230,8 +1230,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.6
      },
-     "mean": 0.702,
-     "std": 0.0135
+     "mean": 0.7,
+     "std": 0.0155
     },
     {
      "params": {
@@ -1243,8 +1243,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7484,
-     "std": 0.0086
+     "mean": 0.7538,
+     "std": 0.0096
     },
     {
      "params": {
@@ -1256,8 +1256,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7557,
-     "std": 0.0125
+     "mean": 0.7583,
+     "std": 0.0119
     },
     {
      "params": {
@@ -1269,8 +1269,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7704,
-     "std": 0.0053
+     "mean": 0.7699,
+     "std": 0.005
     },
     {
      "params": {
@@ -1282,8 +1282,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7599,
-     "std": 0.0189
+     "mean": 0.7608,
+     "std": 0.0185
     },
     {
      "params": {
@@ -1308,8 +1308,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7514,
-     "std": 0.013
+     "mean": 0.7513,
+     "std": 0.0105
     },
     {
      "params": {
@@ -1321,8 +1321,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.758,
-     "std": 0.0194
+     "mean": 0.7586,
+     "std": 0.0189
     },
     {
      "params": {
@@ -1334,8 +1334,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7697,
-     "std": 0.0043
+     "mean": 0.7722,
+     "std": 0.0052
     },
     {
      "params": {
@@ -1347,8 +1347,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7548,
-     "std": 0.0132
+     "mean": 0.755,
+     "std": 0.0121
     },
     {
      "params": {
@@ -1360,8 +1360,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7221,
-     "std": 0.0099
+     "mean": 0.7255,
+     "std": 0.0072
     },
     {
      "params": {
@@ -1373,8 +1373,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.6
      },
-     "mean": 0.757,
-     "std": 0.0165
+     "mean": 0.7551,
+     "std": 0.0188
     },
     {
      "params": {
@@ -1386,8 +1386,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7526,
-     "std": 0.0169
+     "mean": 0.7485,
+     "std": 0.0181
     },
     {
      "params": {
@@ -1398,299 +1398,299 @@
       "max_depth": 7,
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
-     },
-     "mean": 0.7487,
-     "std": 0.0156
-    },
-    {
-     "params": {
-      "subsample": 0.95,
-      "reg_lambda": 10,
-      "n_estimators": 100,
-      "min_child_weight": 10,
-      "max_depth": 2,
-      "learning_rate": 0.06,
-      "colsample_bytree": 0.8
-     },
-     "mean": 0.7552,
-     "std": 0.0198
-    },
-    {
-     "params": {
-      "subsample": 0.95,
-      "reg_lambda": 30,
-      "n_estimators": 100,
-      "min_child_weight": 3,
-      "max_depth": 3,
-      "learning_rate": 0.01,
-      "colsample_bytree": 0.8
-     },
-     "mean": 0.756,
-     "std": 0.0144
-    },
-    {
-     "params": {
-      "subsample": 1.0,
-      "reg_lambda": 30,
-      "n_estimators": 600,
-      "min_child_weight": 10,
-      "max_depth": 7,
-      "learning_rate": 0.005,
-      "colsample_bytree": 0.8
-     },
-     "mean": 0.7565,
-     "std": 0.016
-    },
-    {
-     "params": {
-      "subsample": 1.0,
-      "reg_lambda": 10,
-      "n_estimators": 250,
-      "min_child_weight": 1,
-      "max_depth": 3,
-      "learning_rate": 0.01,
-      "colsample_bytree": 0.6
-     },
-     "mean": 0.7554,
-     "std": 0.0169
-    },
-    {
-     "params": {
-      "subsample": 0.8,
-      "reg_lambda": 30,
-      "n_estimators": 600,
-      "min_child_weight": 3,
-      "max_depth": 2,
-      "learning_rate": 0.005,
-      "colsample_bytree": 0.6
-     },
-     "mean": 0.7574,
-     "std": 0.0191
-    },
-    {
-     "params": {
-      "subsample": 0.95,
-      "reg_lambda": 30,
-      "n_estimators": 50,
-      "min_child_weight": 10,
-      "max_depth": 3,
-      "learning_rate": 0.01,
-      "colsample_bytree": 0.8
-     },
-     "mean": 0.7615,
-     "std": 0.0129
-    },
-    {
-     "params": {
-      "subsample": 0.8,
-      "reg_lambda": 30,
-      "n_estimators": 250,
-      "min_child_weight": 1,
-      "max_depth": 5,
-      "learning_rate": 0.01,
-      "colsample_bytree": 1.0
-     },
-     "mean": 0.7557,
-     "std": 0.0168
-    },
-    {
-     "params": {
-      "subsample": 1.0,
-      "reg_lambda": 10,
-      "n_estimators": 400,
-      "min_child_weight": 10,
-      "max_depth": 6,
-      "learning_rate": 0.005,
-      "colsample_bytree": 0.6
-     },
-     "mean": 0.7575,
-     "std": 0.0152
-    },
-    {
-     "params": {
-      "subsample": 1.0,
-      "reg_lambda": 1,
-      "n_estimators": 100,
-      "min_child_weight": 3,
-      "max_depth": 5,
-      "learning_rate": 0.005,
-      "colsample_bytree": 0.6
-     },
-     "mean": 0.7659,
-     "std": 0.0126
-    },
-    {
-     "params": {
-      "subsample": 1.0,
-      "reg_lambda": 30,
-      "n_estimators": 250,
-      "min_child_weight": 1,
-      "max_depth": 6,
-      "learning_rate": 0.3,
-      "colsample_bytree": 0.8
-     },
-     "mean": 0.7248,
-     "std": 0.0088
-    },
-    {
-     "params": {
-      "subsample": 0.95,
-      "reg_lambda": 1,
-      "n_estimators": 400,
-      "min_child_weight": 5,
-      "max_depth": 7,
-      "learning_rate": 0.06,
-      "colsample_bytree": 0.6
-     },
-     "mean": 0.7201,
-     "std": 0.006
-    },
-    {
-     "params": {
-      "subsample": 0.6,
-      "reg_lambda": 3,
-      "n_estimators": 50,
-      "min_child_weight": 3,
-      "max_depth": 5,
-      "learning_rate": 0.01,
-      "colsample_bytree": 0.6
-     },
-     "mean": 0.7648,
-     "std": 0.0127
-    },
-    {
-     "params": {
-      "subsample": 0.95,
-      "reg_lambda": 1,
-      "n_estimators": 250,
-      "min_child_weight": 1,
-      "max_depth": 6,
-      "learning_rate": 0.01,
-      "colsample_bytree": 0.6
-     },
-     "mean": 0.7565,
-     "std": 0.0107
-    },
-    {
-     "params": {
-      "subsample": 0.95,
-      "reg_lambda": 3,
-      "n_estimators": 150,
-      "min_child_weight": 3,
-      "max_depth": 2,
-      "learning_rate": 0.06,
-      "colsample_bytree": 1.0
-     },
-     "mean": 0.7573,
-     "std": 0.0182
-    },
-    {
-     "params": {
-      "subsample": 0.6,
-      "reg_lambda": 3,
-      "n_estimators": 100,
-      "min_child_weight": 1,
-      "max_depth": 4,
-      "learning_rate": 0.3,
-      "colsample_bytree": 0.8
-     },
-     "mean": 0.734,
-     "std": 0.0105
-    },
-    {
-     "params": {
-      "subsample": 0.95,
-      "reg_lambda": 3,
-      "n_estimators": 50,
-      "min_child_weight": 10,
-      "max_depth": 3,
-      "learning_rate": 0.3,
-      "colsample_bytree": 0.6
-     },
-     "mean": 0.7493,
-     "std": 0.015
-    },
-    {
-     "params": {
-      "subsample": 0.8,
-      "reg_lambda": 1,
-      "n_estimators": 600,
-      "min_child_weight": 5,
-      "max_depth": 4,
-      "learning_rate": 0.02,
-      "colsample_bytree": 0.8
      },
      "mean": 0.7504,
-     "std": 0.0145
+     "std": 0.0154
     },
     {
      "params": {
-      "subsample": 1.0,
-      "reg_lambda": 1,
-      "n_estimators": 400,
-      "min_child_weight": 5,
-      "max_depth": 5,
-      "learning_rate": 0.06,
-      "colsample_bytree": 0.6
-     },
-     "mean": 0.7406,
-     "std": 0.011
-    },
-    {
-     "params": {
-      "subsample": 0.6,
-      "reg_lambda": 10,
-      "n_estimators": 250,
-      "min_child_weight": 10,
-      "max_depth": 6,
-      "learning_rate": 0.03,
-      "colsample_bytree": 0.6
-     },
-     "mean": 0.755,
-     "std": 0.0147
-    },
-    {
-     "params": {
-      "subsample": 1.0,
+      "subsample": 0.95,
       "reg_lambda": 10,
       "n_estimators": 100,
       "min_child_weight": 10,
-      "max_depth": 6,
+      "max_depth": 2,
       "learning_rate": 0.06,
-      "colsample_bytree": 1.0
+      "colsample_bytree": 0.8
      },
-     "mean": 0.7518,
-     "std": 0.0126
+     "mean": 0.7587,
+     "std": 0.0175
     },
     {
      "params": {
-      "subsample": 0.8,
+      "subsample": 0.95,
       "reg_lambda": 30,
-      "n_estimators": 50,
-      "min_child_weight": 1,
-      "max_depth": 6,
-      "learning_rate": 0.06,
-      "colsample_bytree": 1.0
+      "n_estimators": 100,
+      "min_child_weight": 3,
+      "max_depth": 3,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.8
      },
-     "mean": 0.7575,
-     "std": 0.0134
+     "mean": 0.7564,
+     "std": 0.0162
     },
     {
      "params": {
-      "subsample": 0.8,
-      "reg_lambda": 1,
+      "subsample": 1.0,
+      "reg_lambda": 30,
       "n_estimators": 600,
       "min_child_weight": 10,
-      "max_depth": 5,
-      "learning_rate": 0.03,
+      "max_depth": 7,
+      "learning_rate": 0.005,
+      "colsample_bytree": 0.8
+     },
+     "mean": 0.7543,
+     "std": 0.0148
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "reg_lambda": 10,
+      "n_estimators": 250,
+      "min_child_weight": 1,
+      "max_depth": 3,
+      "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7424,
+     "mean": 0.754,
      "std": 0.017
     },
     {
      "params": {
       "subsample": 0.8,
+      "reg_lambda": 30,
+      "n_estimators": 600,
+      "min_child_weight": 3,
+      "max_depth": 2,
+      "learning_rate": 0.005,
+      "colsample_bytree": 0.6
+     },
+     "mean": 0.7562,
+     "std": 0.0216
+    },
+    {
+     "params": {
+      "subsample": 0.95,
+      "reg_lambda": 30,
+      "n_estimators": 50,
+      "min_child_weight": 10,
+      "max_depth": 3,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.8
+     },
+     "mean": 0.7634,
+     "std": 0.0112
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "reg_lambda": 30,
+      "n_estimators": 250,
+      "min_child_weight": 1,
+      "max_depth": 5,
+      "learning_rate": 0.01,
+      "colsample_bytree": 1.0
+     },
+     "mean": 0.7565,
+     "std": 0.0165
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "reg_lambda": 10,
+      "n_estimators": 400,
+      "min_child_weight": 10,
+      "max_depth": 6,
+      "learning_rate": 0.005,
+      "colsample_bytree": 0.6
+     },
+     "mean": 0.756,
+     "std": 0.0164
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "reg_lambda": 1,
+      "n_estimators": 100,
+      "min_child_weight": 3,
+      "max_depth": 5,
+      "learning_rate": 0.005,
+      "colsample_bytree": 0.6
+     },
+     "mean": 0.7628,
+     "std": 0.0121
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "reg_lambda": 30,
+      "n_estimators": 250,
+      "min_child_weight": 1,
+      "max_depth": 6,
+      "learning_rate": 0.3,
+      "colsample_bytree": 0.8
+     },
+     "mean": 0.7207,
+     "std": 0.0122
+    },
+    {
+     "params": {
+      "subsample": 0.95,
+      "reg_lambda": 1,
+      "n_estimators": 400,
+      "min_child_weight": 5,
+      "max_depth": 7,
+      "learning_rate": 0.06,
+      "colsample_bytree": 0.6
+     },
+     "mean": 0.7267,
+     "std": 0.012
+    },
+    {
+     "params": {
+      "subsample": 0.6,
+      "reg_lambda": 3,
+      "n_estimators": 50,
+      "min_child_weight": 3,
+      "max_depth": 5,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.6
+     },
+     "mean": 0.7637,
+     "std": 0.0126
+    },
+    {
+     "params": {
+      "subsample": 0.95,
+      "reg_lambda": 1,
+      "n_estimators": 250,
+      "min_child_weight": 1,
+      "max_depth": 6,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.6
+     },
+     "mean": 0.7591,
+     "std": 0.01
+    },
+    {
+     "params": {
+      "subsample": 0.95,
+      "reg_lambda": 3,
+      "n_estimators": 150,
+      "min_child_weight": 3,
+      "max_depth": 2,
+      "learning_rate": 0.06,
+      "colsample_bytree": 1.0
+     },
+     "mean": 0.7578,
+     "std": 0.0184
+    },
+    {
+     "params": {
+      "subsample": 0.6,
+      "reg_lambda": 3,
+      "n_estimators": 100,
+      "min_child_weight": 1,
+      "max_depth": 4,
+      "learning_rate": 0.3,
+      "colsample_bytree": 0.8
+     },
+     "mean": 0.7303,
+     "std": 0.0068
+    },
+    {
+     "params": {
+      "subsample": 0.95,
+      "reg_lambda": 3,
+      "n_estimators": 50,
+      "min_child_weight": 10,
+      "max_depth": 3,
+      "learning_rate": 0.3,
+      "colsample_bytree": 0.6
+     },
+     "mean": 0.7488,
+     "std": 0.0148
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "reg_lambda": 1,
+      "n_estimators": 600,
+      "min_child_weight": 5,
+      "max_depth": 4,
+      "learning_rate": 0.02,
+      "colsample_bytree": 0.8
+     },
+     "mean": 0.7464,
+     "std": 0.0169
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "reg_lambda": 1,
+      "n_estimators": 400,
+      "min_child_weight": 5,
+      "max_depth": 5,
+      "learning_rate": 0.06,
+      "colsample_bytree": 0.6
+     },
+     "mean": 0.736,
+     "std": 0.0108
+    },
+    {
+     "params": {
+      "subsample": 0.6,
+      "reg_lambda": 10,
+      "n_estimators": 250,
+      "min_child_weight": 10,
+      "max_depth": 6,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.6
+     },
+     "mean": 0.7525,
+     "std": 0.0176
+    },
+    {
+     "params": {
+      "subsample": 1.0,
+      "reg_lambda": 10,
+      "n_estimators": 100,
+      "min_child_weight": 10,
+      "max_depth": 6,
+      "learning_rate": 0.06,
+      "colsample_bytree": 1.0
+     },
+     "mean": 0.7491,
+     "std": 0.0162
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "reg_lambda": 30,
+      "n_estimators": 50,
+      "min_child_weight": 1,
+      "max_depth": 6,
+      "learning_rate": 0.06,
+      "colsample_bytree": 1.0
+     },
+     "mean": 0.7567,
+     "std": 0.0141
+    },
+    {
+     "params": {
+      "subsample": 0.8,
+      "reg_lambda": 1,
+      "n_estimators": 600,
+      "min_child_weight": 10,
+      "max_depth": 5,
+      "learning_rate": 0.03,
+      "colsample_bytree": 0.6
+     },
+     "mean": 0.744,
+     "std": 0.0107
+    },
+    {
+     "params": {
+      "subsample": 0.8,
       "reg_lambda": 10,
       "n_estimators": 600,
       "min_child_weight": 10,
@@ -1698,8 +1698,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.736,
-     "std": 0.0122
+     "mean": 0.7378,
+     "std": 0.0164
     },
     {
      "params": {
@@ -1711,8 +1711,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7426,
-     "std": 0.0122
+     "mean": 0.7369,
+     "std": 0.0118
     },
     {
      "params": {
@@ -1724,8 +1724,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7476,
-     "std": 0.0132
+     "mean": 0.7479,
+     "std": 0.0102
     },
     {
      "params": {
@@ -1737,8 +1737,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7607,
-     "std": 0.0184
+     "mean": 0.7612,
+     "std": 0.0207
     },
     {
      "params": {
@@ -1750,8 +1750,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7536,
-     "std": 0.0172
+     "mean": 0.7539,
+     "std": 0.0177
     },
     {
      "params": {
@@ -1763,8 +1763,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7585,
-     "std": 0.0146
+     "mean": 0.7565,
+     "std": 0.0176
     },
     {
      "params": {
@@ -1776,8 +1776,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7501,
-     "std": 0.012
+     "mean": 0.7487,
+     "std": 0.0113
     },
     {
      "params": {
@@ -1789,8 +1789,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.754,
-     "std": 0.0137
+     "mean": 0.7536,
+     "std": 0.0133
     },
     {
      "params": {
@@ -1802,8 +1802,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7456,
-     "std": 0.015
+     "mean": 0.7434,
+     "std": 0.0159
     },
     {
      "params": {
@@ -1815,8 +1815,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7582,
-     "std": 0.0172
+     "mean": 0.7568,
+     "std": 0.0175
     },
     {
      "params": {
@@ -1828,8 +1828,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7526,
-     "std": 0.0132
+     "mean": 0.7431,
+     "std": 0.0123
     },
     {
      "params": {
@@ -1841,8 +1841,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7608,
-     "std": 0.0106
+     "mean": 0.7627,
+     "std": 0.0105
     },
     {
      "params": {
@@ -1854,8 +1854,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7658,
-     "std": 0.0115
+     "mean": 0.7622,
+     "std": 0.0118
     }
    ]
   },
@@ -1925,8 +1925,8 @@
      1
     ]
    },
-   "default_cv": 0.7298,
-   "best_cv": 0.7706,
+   "default_cv": 0.7367,
+   "best_cv": 0.77,
    "best_params": {
     "subsample_freq": 1,
     "subsample": 0.8,
@@ -1951,8 +1951,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7471,
-     "std": 0.0138
+     "mean": 0.7497,
+     "std": 0.0133
     },
     {
      "params": {
@@ -1966,8 +1966,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7144,
-     "std": 0.0082
+     "mean": 0.7115,
+     "std": 0.0063
     },
     {
      "params": {
@@ -1981,8 +1981,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7568,
-     "std": 0.0155
+     "mean": 0.7563,
+     "std": 0.0177
     },
     {
      "params": {
@@ -1996,8 +1996,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7589,
-     "std": 0.0169
+     "mean": 0.7594,
+     "std": 0.0189
     },
     {
      "params": {
@@ -2011,8 +2011,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7573,
-     "std": 0.0189
+     "mean": 0.7589,
+     "std": 0.0166
     },
     {
      "params": {
@@ -2026,8 +2026,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7532,
-     "std": 0.0176
+     "mean": 0.753,
+     "std": 0.0175
     },
     {
      "params": {
@@ -2041,8 +2041,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7057,
-     "std": 0.0111
+     "mean": 0.7155,
+     "std": 0.0053
     },
     {
      "params": {
@@ -2056,8 +2056,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7519,
-     "std": 0.013
+     "mean": 0.7517,
+     "std": 0.0132
     },
     {
      "params": {
@@ -2071,8 +2071,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7491,
-     "std": 0.0171
+     "mean": 0.7486,
+     "std": 0.015
     },
     {
      "params": {
@@ -2086,8 +2086,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7422,
-     "std": 0.0104
+     "mean": 0.7446,
+     "std": 0.0112
     },
     {
      "params": {
@@ -2116,8 +2116,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7537,
-     "std": 0.0148
+     "mean": 0.754,
+     "std": 0.0142
     },
     {
      "params": {
@@ -2131,8 +2131,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7514,
-     "std": 0.0166
+     "mean": 0.7498,
+     "std": 0.0149
     },
     {
      "params": {
@@ -2146,8 +2146,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.753,
-     "std": 0.0144
+     "mean": 0.7527,
+     "std": 0.0163
     },
     {
      "params": {
@@ -2176,8 +2176,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7559,
-     "std": 0.0219
+     "mean": 0.7556,
+     "std": 0.0217
     },
     {
      "params": {
@@ -2191,8 +2191,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.754,
-     "std": 0.0164
+     "mean": 0.7517,
+     "std": 0.0157
     },
     {
      "params": {
@@ -2206,8 +2206,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.6
      },
-     "mean": 0.757,
-     "std": 0.0187
+     "mean": 0.7516,
+     "std": 0.0155
     },
     {
      "params": {
@@ -2221,8 +2221,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7243,
-     "std": 0.0118
+     "mean": 0.723,
+     "std": 0.0089
     },
     {
      "params": {
@@ -2236,8 +2236,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7328,
-     "std": 0.012
+     "mean": 0.7307,
+     "std": 0.0115
     },
     {
      "params": {
@@ -2251,8 +2251,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7589,
-     "std": 0.0192
+     "mean": 0.7606,
+     "std": 0.0167
     },
     {
      "params": {
@@ -2266,8 +2266,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7268,
-     "std": 0.0069
+     "mean": 0.7289,
+     "std": 0.0073
     },
     {
      "params": {
@@ -2281,8 +2281,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7511,
-     "std": 0.0155
+     "mean": 0.7514,
+     "std": 0.0162
     },
     {
      "params": {
@@ -2296,8 +2296,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7383,
-     "std": 0.0114
+     "mean": 0.7385,
+     "std": 0.0117
     },
     {
      "params": {
@@ -2311,8 +2311,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7571,
-     "std": 0.0169
+     "mean": 0.758,
+     "std": 0.0174
     },
     {
      "params": {
@@ -2326,8 +2326,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7654,
-     "std": 0.0091
+     "mean": 0.7646,
+     "std": 0.0102
     },
     {
      "params": {
@@ -2341,8 +2341,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7525,
-     "std": 0.0139
+     "mean": 0.7561,
+     "std": 0.0136
     },
     {
      "params": {
@@ -2356,8 +2356,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7201,
-     "std": 0.0108
+     "mean": 0.7152,
+     "std": 0.0028
     },
     {
      "params": {
@@ -2371,8 +2371,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7451,
-     "std": 0.0137
+     "mean": 0.7467,
+     "std": 0.0145
     },
     {
      "params": {
@@ -2386,8 +2386,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7439,
-     "std": 0.0113
+     "mean": 0.7462,
+     "std": 0.0148
     },
     {
      "params": {
@@ -2401,8 +2401,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7706,
-     "std": 0.0031
+     "mean": 0.77,
+     "std": 0.0042
     },
     {
      "params": {
@@ -2416,8 +2416,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.8
      },
-     "mean": 0.71,
-     "std": 0.0058
+     "mean": 0.7135,
+     "std": 0.006
     },
     {
      "params": {
@@ -2431,8 +2431,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7571,
-     "std": 0.014
+     "mean": 0.7566,
+     "std": 0.0138
     },
     {
      "params": {
@@ -2446,8 +2446,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 1.0
      },
-     "mean": 0.758,
-     "std": 0.0178
+     "mean": 0.7543,
+     "std": 0.0172
     },
     {
      "params": {
@@ -2461,8 +2461,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7471,
-     "std": 0.0104
+     "mean": 0.7474,
+     "std": 0.0161
     },
     {
      "params": {
@@ -2476,8 +2476,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7283,
-     "std": 0.0158
+     "mean": 0.725,
+     "std": 0.012
     },
     {
      "params": {
@@ -2491,8 +2491,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7382,
-     "std": 0.0154
+     "mean": 0.7437,
+     "std": 0.0096
     },
     {
      "params": {
@@ -2506,8 +2506,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7574,
-     "std": 0.0163
+     "mean": 0.7578,
+     "std": 0.0168
     },
     {
      "params": {
@@ -2522,7 +2522,7 @@
       "colsample_bytree": 0.8
      },
      "mean": 0.7465,
-     "std": 0.0143
+     "std": 0.0128
     },
     {
      "params": {
@@ -2536,8 +2536,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7472,
-     "std": 0.0166
+     "mean": 0.7454,
+     "std": 0.0163
     },
     {
      "params": {
@@ -2551,8 +2551,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7516,
-     "std": 0.0143
+     "mean": 0.7528,
+     "std": 0.0136
     },
     {
      "params": {
@@ -2566,8 +2566,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7534,
-     "std": 0.0169
+     "mean": 0.7539,
+     "std": 0.0175
     },
     {
      "params": {
@@ -2581,8 +2581,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7506,
-     "std": 0.0166
+     "mean": 0.7544,
+     "std": 0.0156
     },
     {
      "params": {
@@ -2596,8 +2596,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7552,
-     "std": 0.0154
+     "mean": 0.7551,
+     "std": 0.0164
     },
     {
      "params": {
@@ -2611,8 +2611,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7558,
-     "std": 0.0157
+     "mean": 0.7543,
+     "std": 0.0135
     },
     {
      "params": {
@@ -2626,8 +2626,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7545,
-     "std": 0.0157
+     "mean": 0.7539,
+     "std": 0.0103
     },
     {
      "params": {
@@ -2641,8 +2641,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.754,
-     "std": 0.015
+     "mean": 0.7527,
+     "std": 0.0153
     },
     {
      "params": {
@@ -2656,7 +2656,7 @@
       "learning_rate": 0.005,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7578,
+     "mean": 0.7577,
      "std": 0.014
     },
     {
@@ -2671,8 +2671,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7529,
-     "std": 0.018
+     "mean": 0.7561,
+     "std": 0.0146
     },
     {
      "params": {
@@ -2686,8 +2686,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7554,
-     "std": 0.0127
+     "mean": 0.7555,
+     "std": 0.0149
     },
     {
      "params": {
@@ -2701,8 +2701,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7269,
-     "std": 0.0062
+     "mean": 0.7251,
+     "std": 0.0084
     },
     {
      "params": {
@@ -2716,8 +2716,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7187,
-     "std": 0.009
+     "mean": 0.7241,
+     "std": 0.0112
     },
     {
      "params": {
@@ -2731,8 +2731,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.6
      },
-     "mean": 0.755,
-     "std": 0.0126
+     "mean": 0.754,
+     "std": 0.0125
     },
     {
      "params": {
@@ -2746,8 +2746,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7444,
-     "std": 0.0171
+     "mean": 0.7458,
+     "std": 0.0182
     },
     {
      "params": {
@@ -2761,8 +2761,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7513,
-     "std": 0.0123
+     "mean": 0.7512,
+     "std": 0.0148
     },
     {
      "params": {
@@ -2776,8 +2776,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7239,
-     "std": 0.0137
+     "mean": 0.7219,
+     "std": 0.0047
     },
     {
      "params": {
@@ -2791,8 +2791,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7571,
-     "std": 0.0195
+     "mean": 0.7578,
+     "std": 0.019
     },
     {
      "params": {
@@ -2806,8 +2806,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.6
      },
-     "mean": 0.7546,
-     "std": 0.0102
+     "mean": 0.7551,
+     "std": 0.0154
     },
     {
      "params": {
@@ -2821,8 +2821,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 1.0
      },
-     "mean": 0.725,
-     "std": 0.0054
+     "mean": 0.7213,
+     "std": 0.0097
     },
     {
      "params": {
@@ -2836,8 +2836,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7538,
-     "std": 0.0154
+     "mean": 0.7541,
+     "std": 0.0162
     }
    ]
   }
@@ -2878,8 +2878,8 @@
      10000.0
     ]
    },
-   "default_cv": 0.7698,
-   "best_cv": 0.7767,
+   "default_cv": 0.7701,
+   "best_cv": 0.777,
    "best_params": {
     "alpha": 56.2341
    },
@@ -2888,175 +2888,175 @@
      "params": {
       "alpha": 0.01
      },
-     "mean": 0.7683,
+     "mean": 0.7685,
      "std": 0.1298
     },
     {
      "params": {
       "alpha": 0.0178
      },
-     "mean": 0.7683,
-     "std": 0.1297
+     "mean": 0.7686,
+     "std": 0.1298
     },
     {
      "params": {
       "alpha": 0.0316
      },
-     "mean": 0.7683,
-     "std": 0.1297
+     "mean": 0.7686,
+     "std": 0.1298
     },
     {
      "params": {
       "alpha": 0.0562
      },
-     "mean": 0.7683,
+     "mean": 0.7686,
      "std": 0.1298
     },
     {
      "params": {
       "alpha": 0.1
      },
-     "mean": 0.7684,
+     "mean": 0.7687,
      "std": 0.1298
     },
     {
      "params": {
       "alpha": 0.1778
      },
-     "mean": 0.7685,
+     "mean": 0.7688,
      "std": 0.1299
     },
     {
      "params": {
       "alpha": 0.3162
      },
-     "mean": 0.7688,
-     "std": 0.13
+     "mean": 0.7691,
+     "std": 0.1301
     },
     {
      "params": {
       "alpha": 0.5623
      },
-     "mean": 0.7692,
+     "mean": 0.7695,
      "std": 0.1303
     },
     {
      "params": {
       "alpha": 1.0
      },
-     "mean": 0.7698,
+     "mean": 0.7701,
      "std": 0.1307
     },
     {
      "params": {
       "alpha": 1.7783
      },
-     "mean": 0.7708,
-     "std": 0.1312
+     "mean": 0.771,
+     "std": 0.1313
     },
     {
      "params": {
       "alpha": 3.1623
      },
-     "mean": 0.772,
+     "mean": 0.7723,
      "std": 0.132
     },
     {
      "params": {
       "alpha": 5.6234
      },
-     "mean": 0.7734,
+     "mean": 0.7736,
      "std": 0.1327
     },
     {
      "params": {
       "alpha": 10.0
      },
-     "mean": 0.7747,
-     "std": 0.1331
+     "mean": 0.775,
+     "std": 0.133
     },
     {
      "params": {
       "alpha": 17.7828
      },
-     "mean": 0.7757,
-     "std": 0.1327
+     "mean": 0.776,
+     "std": 0.1326
     },
     {
      "params": {
       "alpha": 31.6228
      },
-     "mean": 0.7765,
-     "std": 0.1311
+     "mean": 0.7768,
+     "std": 0.1309
     },
     {
      "params": {
       "alpha": 56.2341
      },
-     "mean": 0.7767,
-     "std": 0.1281
+     "mean": 0.777,
+     "std": 0.1278
     },
     {
      "params": {
       "alpha": 100.0
      },
-     "mean": 0.776,
-     "std": 0.1239
+     "mean": 0.7764,
+     "std": 0.1235
     },
     {
      "params": {
       "alpha": 177.8279
      },
-     "mean": 0.7739,
-     "std": 0.1192
+     "mean": 0.7743,
+     "std": 0.1188
     },
     {
      "params": {
       "alpha": 316.2278
      },
-     "mean": 0.77,
-     "std": 0.1154
+     "mean": 0.7704,
+     "std": 0.1149
     },
     {
      "params": {
       "alpha": 562.3413
      },
-     "mean": 0.7645,
-     "std": 0.114
+     "mean": 0.7648,
+     "std": 0.1136
     },
     {
      "params": {
       "alpha": 1000.0
      },
-     "mean": 0.7566,
-     "std": 0.1169
+     "mean": 0.7569,
+     "std": 0.1166
     },
     {
      "params": {
       "alpha": 1778.2794
      },
-     "mean": 0.7427,
-     "std": 0.1249
+     "mean": 0.743,
+     "std": 0.1247
     },
     {
      "params": {
       "alpha": 3162.2777
      },
-     "mean": 0.7146,
-     "std": 0.1352
+     "mean": 0.7148,
+     "std": 0.1351
     },
     {
      "params": {
       "alpha": 5623.4133
      },
-     "mean": 0.6615,
-     "std": 0.1412
+     "mean": 0.6618,
+     "std": 0.141
     },
     {
      "params": {
       "alpha": 10000.0
      },
-     "mean": 0.5761,
+     "mean": 0.5764,
      "std": 0.1359
     }
    ]
@@ -3097,13 +3097,13 @@
      "sqrt"
     ]
    },
-   "default_cv": 0.6664,
-   "best_cv": 0.6765,
+   "default_cv": 0.6582,
+   "best_cv": 0.6743,
    "best_params": {
-    "n_estimators": 100,
+    "n_estimators": 400,
     "min_samples_leaf": 1,
-    "max_features": "sqrt",
-    "max_depth": 16
+    "max_features": 0.5,
+    "max_depth": 8
    },
    "trials": [
     {
@@ -3113,8 +3113,8 @@
       "max_features": 0.7,
       "max_depth": 6
      },
-     "mean": 0.5189,
-     "std": 0.1004
+     "mean": 0.5206,
+     "std": 0.1044
     },
     {
      "params": {
@@ -3123,8 +3123,8 @@
       "max_features": 1.0,
       "max_depth": 4
      },
-     "mean": 0.4084,
-     "std": 0.1214
+     "mean": 0.4088,
+     "std": 0.1213
     },
     {
      "params": {
@@ -3133,8 +3133,8 @@
       "max_features": 0.5,
       "max_depth": 8
      },
-     "mean": 0.6173,
-     "std": 0.0881
+     "mean": 0.6367,
+     "std": 0.0866
     },
     {
      "params": {
@@ -3143,8 +3143,8 @@
       "max_features": 1.0,
       "max_depth": 16
      },
-     "mean": 0.5288,
-     "std": 0.1169
+     "mean": 0.5281,
+     "std": 0.1167
     },
     {
      "params": {
@@ -3153,8 +3153,8 @@
       "max_features": 1.0,
       "max_depth": 12
      },
-     "mean": 0.5288,
-     "std": 0.1169
+     "mean": 0.5281,
+     "std": 0.1168
     },
     {
      "params": {
@@ -3163,8 +3163,8 @@
       "max_features": 1.0,
       "max_depth": 12
      },
-     "mean": 0.5228,
-     "std": 0.1234
+     "mean": 0.522,
+     "std": 0.1231
     },
     {
      "params": {
@@ -3173,8 +3173,8 @@
       "max_features": 0.5,
       "max_depth": 6
      },
-     "mean": 0.5139,
-     "std": 0.095
+     "mean": 0.5176,
+     "std": 0.0995
     },
     {
      "params": {
@@ -3183,8 +3183,8 @@
       "max_features": 0.7,
       "max_depth": null
      },
-     "mean": 0.6441,
-     "std": 0.1143
+     "mean": 0.6454,
+     "std": 0.1242
     },
     {
      "params": {
@@ -3193,8 +3193,8 @@
       "max_features": "sqrt",
       "max_depth": null
      },
-     "mean": 0.6113,
-     "std": 0.0799
+     "mean": 0.6233,
+     "std": 0.0801
     },
     {
      "params": {
@@ -3203,8 +3203,8 @@
       "max_features": "sqrt",
       "max_depth": 8
      },
-     "mean": 0.4052,
-     "std": 0.1162
+     "mean": 0.4099,
+     "std": 0.1142
     },
     {
      "params": {
@@ -3213,8 +3213,8 @@
       "max_features": "sqrt",
       "max_depth": 12
      },
-     "mean": 0.5585,
-     "std": 0.1059
+     "mean": 0.5657,
+     "std": 0.1069
     },
     {
      "params": {
@@ -3223,8 +3223,8 @@
       "max_features": 0.5,
       "max_depth": 12
      },
-     "mean": 0.564,
-     "std": 0.1075
+     "mean": 0.5663,
+     "std": 0.1096
     },
     {
      "params": {
@@ -3233,8 +3233,8 @@
       "max_features": "sqrt",
       "max_depth": 6
      },
-     "mean": 0.5024,
-     "std": 0.1062
+     "mean": 0.5028,
+     "std": 0.1069
     },
     {
      "params": {
@@ -3243,8 +3243,8 @@
       "max_features": 0.5,
       "max_depth": 8
      },
-     "mean": 0.413,
-     "std": 0.1128
+     "mean": 0.4162,
+     "std": 0.1078
     },
     {
      "params": {
@@ -3253,308 +3253,308 @@
       "max_features": 0.5,
       "max_depth": 16
      },
-     "mean": 0.6601,
-     "std": 0.094
+     "mean": 0.6602,
+     "std": 0.0992
     },
     {
      "params": {
       "n_estimators": 600,
+      "min_samples_leaf": 20,
+      "max_features": 0.5,
+      "max_depth": 4
+     },
+     "mean": 0.4071,
+     "std": 0.1096
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt",
+      "max_depth": 6
+     },
+     "mean": 0.6711,
+     "std": 0.0999
+    },
+    {
+     "params": {
+      "n_estimators": 600,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": null
+     },
+     "mean": 0.6585,
+     "std": 0.1003
+    },
+    {
+     "params": {
+      "n_estimators": 100,
+      "min_samples_leaf": 20,
+      "max_features": 0.7,
+      "max_depth": 16
+     },
+     "mean": 0.4105,
+     "std": 0.1122
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 3,
+      "max_features": 0.5,
+      "max_depth": 4
+     },
+     "mean": 0.6342,
+     "std": 0.0881
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 6,
+      "max_features": "sqrt",
+      "max_depth": 16
+     },
+     "mean": 0.5646,
+     "std": 0.1115
+    },
+    {
+     "params": {
+      "n_estimators": 400,
+      "min_samples_leaf": 10,
+      "max_features": "sqrt",
+      "max_depth": null
+     },
+     "mean": 0.5069,
+     "std": 0.107
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 20,
+      "max_features": 1.0,
+      "max_depth": 12
+     },
+     "mean": 0.4068,
+     "std": 0.1242
+    },
+    {
+     "params": {
+      "n_estimators": 100,
+      "min_samples_leaf": 6,
+      "max_features": 0.7,
+      "max_depth": 6
+     },
+     "mean": 0.5587,
+     "std": 0.1174
+    },
+    {
+     "params": {
+      "n_estimators": 400,
+      "min_samples_leaf": 3,
+      "max_features": 0.7,
+      "max_depth": 16
+     },
+     "mean": 0.6331,
+     "std": 0.0984
+    },
+    {
+     "params": {
+      "n_estimators": 100,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt",
+      "max_depth": 4
+     },
+     "mean": 0.6021,
+     "std": 0.0756
+    },
+    {
+     "params": {
+      "n_estimators": 600,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": 6
+     },
+     "mean": 0.657,
+     "std": 0.102
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 10,
+      "max_features": 0.7,
+      "max_depth": 12
+     },
+     "mean": 0.5188,
+     "std": 0.1095
+    },
+    {
+     "params": {
+      "n_estimators": 100,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "max_depth": 6
+     },
+     "mean": 0.6359,
+     "std": 0.0892
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt",
+      "max_depth": null
+     },
+     "mean": 0.671,
+     "std": 0.0875
+    },
+    {
+     "params": {
+      "n_estimators": 100,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt",
+      "max_depth": 16
+     },
+     "mean": 0.6022,
+     "std": 0.0728
+    },
+    {
+     "params": {
+      "n_estimators": 100,
+      "min_samples_leaf": 6,
+      "max_features": 0.7,
+      "max_depth": 16
+     },
+     "mean": 0.5613,
+     "std": 0.1173
+    },
+    {
+     "params": {
+      "n_estimators": 100,
+      "min_samples_leaf": 2,
+      "max_features": 0.5,
+      "max_depth": 12
+     },
+     "mean": 0.6417,
+     "std": 0.0987
+    },
+    {
+     "params": {
+      "n_estimators": 600,
+      "min_samples_leaf": 3,
+      "max_features": 0.5,
+      "max_depth": 16
+     },
+     "mean": 0.6332,
+     "std": 0.0873
+    },
+    {
+     "params": {
+      "n_estimators": 600,
+      "min_samples_leaf": 3,
+      "max_features": 0.7,
+      "max_depth": 6
+     },
+     "mean": 0.6277,
+     "std": 0.1025
+    },
+    {
+     "params": {
+      "n_estimators": 200,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt",
+      "max_depth": null
+     },
+     "mean": 0.6222,
+     "std": 0.0804
+    },
+    {
+     "params": {
+      "n_estimators": 400,
+      "min_samples_leaf": 3,
+      "max_features": 1.0,
+      "max_depth": null
+     },
+     "mean": 0.6319,
+     "std": 0.123
+    },
+    {
+     "params": {
+      "n_estimators": 400,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "max_depth": null
+     },
+     "mean": 0.6483,
+     "std": 0.0752
+    },
+    {
+     "params": {
+      "n_estimators": 400,
+      "min_samples_leaf": 2,
+      "max_features": 1.0,
+      "max_depth": null
+     },
+     "mean": 0.6353,
+     "std": 0.1427
+    },
+    {
+     "params": {
+      "n_estimators": 100,
+      "min_samples_leaf": 20,
+      "max_features": "sqrt",
+      "max_depth": 16
+     },
+     "mean": 0.4088,
+     "std": 0.1138
+    },
+    {
+     "params": {
+      "n_estimators": 600,
+      "min_samples_leaf": 10,
+      "max_features": 0.5,
+      "max_depth": 16
+     },
+     "mean": 0.5191,
+     "std": 0.1011
+    },
+    {
+     "params": {
+      "n_estimators": 600,
+      "min_samples_leaf": 10,
+      "max_features": 0.5,
+      "max_depth": 4
+     },
+     "mean": 0.5182,
+     "std": 0.1002
+    },
+    {
+     "params": {
+      "n_estimators": 600,
+      "min_samples_leaf": 20,
+      "max_features": "sqrt",
+      "max_depth": 8
+     },
+     "mean": 0.4114,
+     "std": 0.1142
+    },
+    {
+     "params": {
+      "n_estimators": 400,
+      "min_samples_leaf": 1,
+      "max_features": 0.5,
+      "max_depth": 8
+     },
+     "mean": 0.6743,
+     "std": 0.1175
+    },
+    {
+     "params": {
+      "n_estimators": 200,
       "min_samples_leaf": 20,
       "max_features": 0.5,
       "max_depth": 4
      },
      "mean": 0.4099,
-     "std": 0.1114
-    },
-    {
-     "params": {
-      "n_estimators": 200,
-      "min_samples_leaf": 1,
-      "max_features": "sqrt",
-      "max_depth": 6
-     },
-     "mean": 0.6619,
-     "std": 0.1051
-    },
-    {
-     "params": {
-      "n_estimators": 600,
-      "min_samples_leaf": 2,
-      "max_features": 0.5,
-      "max_depth": null
-     },
-     "mean": 0.6534,
-     "std": 0.098
-    },
-    {
-     "params": {
-      "n_estimators": 100,
-      "min_samples_leaf": 20,
-      "max_features": 0.7,
-      "max_depth": 16
-     },
-     "mean": 0.4172,
-     "std": 0.116
-    },
-    {
-     "params": {
-      "n_estimators": 200,
-      "min_samples_leaf": 3,
-      "max_features": 0.5,
-      "max_depth": 4
-     },
-     "mean": 0.6171,
-     "std": 0.0921
-    },
-    {
-     "params": {
-      "n_estimators": 200,
-      "min_samples_leaf": 6,
-      "max_features": "sqrt",
-      "max_depth": 16
-     },
-     "mean": 0.5586,
-     "std": 0.1081
-    },
-    {
-     "params": {
-      "n_estimators": 400,
-      "min_samples_leaf": 10,
-      "max_features": "sqrt",
-      "max_depth": null
-     },
-     "mean": 0.4974,
-     "std": 0.1006
-    },
-    {
-     "params": {
-      "n_estimators": 200,
-      "min_samples_leaf": 20,
-      "max_features": 1.0,
-      "max_depth": 12
-     },
-     "mean": 0.4069,
-     "std": 0.1241
-    },
-    {
-     "params": {
-      "n_estimators": 100,
-      "min_samples_leaf": 6,
-      "max_features": 0.7,
-      "max_depth": 6
-     },
-     "mean": 0.5585,
-     "std": 0.1109
-    },
-    {
-     "params": {
-      "n_estimators": 400,
-      "min_samples_leaf": 3,
-      "max_features": 0.7,
-      "max_depth": 16
-     },
-     "mean": 0.6256,
-     "std": 0.0993
-    },
-    {
-     "params": {
-      "n_estimators": 100,
-      "min_samples_leaf": 3,
-      "max_features": "sqrt",
-      "max_depth": 4
-     },
-     "mean": 0.5948,
-     "std": 0.0814
-    },
-    {
-     "params": {
-      "n_estimators": 600,
-      "min_samples_leaf": 2,
-      "max_features": 0.5,
-      "max_depth": 6
-     },
-     "mean": 0.6522,
-     "std": 0.0959
-    },
-    {
-     "params": {
-      "n_estimators": 200,
-      "min_samples_leaf": 10,
-      "max_features": 0.7,
-      "max_depth": 12
-     },
-     "mean": 0.5194,
-     "std": 0.107
-    },
-    {
-     "params": {
-      "n_estimators": 100,
-      "min_samples_leaf": 2,
-      "max_features": "sqrt",
-      "max_depth": 6
-     },
-     "mean": 0.6293,
-     "std": 0.0764
-    },
-    {
-     "params": {
-      "n_estimators": 200,
-      "min_samples_leaf": 1,
-      "max_features": "sqrt",
-      "max_depth": null
-     },
-     "mean": 0.6649,
-     "std": 0.108
-    },
-    {
-     "params": {
-      "n_estimators": 100,
-      "min_samples_leaf": 3,
-      "max_features": "sqrt",
-      "max_depth": 16
-     },
-     "mean": 0.6102,
-     "std": 0.0704
-    },
-    {
-     "params": {
-      "n_estimators": 100,
-      "min_samples_leaf": 6,
-      "max_features": 0.7,
-      "max_depth": 16
-     },
-     "mean": 0.5614,
-     "std": 0.1116
-    },
-    {
-     "params": {
-      "n_estimators": 100,
-      "min_samples_leaf": 2,
-      "max_features": 0.5,
-      "max_depth": 12
-     },
-     "mean": 0.6487,
-     "std": 0.1007
-    },
-    {
-     "params": {
-      "n_estimators": 600,
-      "min_samples_leaf": 3,
-      "max_features": 0.5,
-      "max_depth": 16
-     },
-     "mean": 0.6245,
-     "std": 0.092
-    },
-    {
-     "params": {
-      "n_estimators": 600,
-      "min_samples_leaf": 3,
-      "max_features": 0.7,
-      "max_depth": 6
-     },
-     "mean": 0.621,
-     "std": 0.1055
-    },
-    {
-     "params": {
-      "n_estimators": 200,
-      "min_samples_leaf": 3,
-      "max_features": "sqrt",
-      "max_depth": null
-     },
-     "mean": 0.6066,
-     "std": 0.0812
-    },
-    {
-     "params": {
-      "n_estimators": 400,
-      "min_samples_leaf": 3,
-      "max_features": 1.0,
-      "max_depth": null
-     },
-     "mean": 0.6294,
-     "std": 0.1247
-    },
-    {
-     "params": {
-      "n_estimators": 400,
-      "min_samples_leaf": 2,
-      "max_features": "sqrt",
-      "max_depth": null
-     },
-     "mean": 0.6435,
-     "std": 0.0849
-    },
-    {
-     "params": {
-      "n_estimators": 400,
-      "min_samples_leaf": 2,
-      "max_features": 1.0,
-      "max_depth": null
-     },
-     "mean": 0.6308,
-     "std": 0.1411
-    },
-    {
-     "params": {
-      "n_estimators": 100,
-      "min_samples_leaf": 20,
-      "max_features": "sqrt",
-      "max_depth": 16
-     },
-     "mean": 0.4063,
-     "std": 0.1167
-    },
-    {
-     "params": {
-      "n_estimators": 600,
-      "min_samples_leaf": 10,
-      "max_features": 0.5,
-      "max_depth": 16
-     },
-     "mean": 0.5135,
-     "std": 0.0963
-    },
-    {
-     "params": {
-      "n_estimators": 600,
-      "min_samples_leaf": 10,
-      "max_features": 0.5,
-      "max_depth": 4
-     },
-     "mean": 0.5137,
-     "std": 0.0965
-    },
-    {
-     "params": {
-      "n_estimators": 600,
-      "min_samples_leaf": 20,
-      "max_features": "sqrt",
-      "max_depth": 8
-     },
-     "mean": 0.4054,
-     "std": 0.1132
-    },
-    {
-     "params": {
-      "n_estimators": 400,
-      "min_samples_leaf": 1,
-      "max_features": 0.5,
-      "max_depth": 8
-     },
-     "mean": 0.6707,
-     "std": 0.1139
-    },
-    {
-     "params": {
-      "n_estimators": 200,
-      "min_samples_leaf": 20,
-      "max_features": 0.5,
-      "max_depth": 4
-     },
-     "mean": 0.4043,
-     "std": 0.1145
+     "std": 0.1127
     },
     {
      "params": {
@@ -3563,8 +3563,8 @@
       "max_features": 1.0,
       "max_depth": 4
      },
-     "mean": 0.5557,
-     "std": 0.1326
+     "mean": 0.5582,
+     "std": 0.1328
     },
     {
      "params": {
@@ -3573,7 +3573,7 @@
       "max_features": 1.0,
       "max_depth": 6
      },
-     "mean": 0.529,
+     "mean": 0.5284,
      "std": 0.1172
     },
     {
@@ -3583,8 +3583,8 @@
       "max_features": 1.0,
       "max_depth": 6
      },
-     "mean": 0.6481,
-     "std": 0.1418
+     "mean": 0.6508,
+     "std": 0.1448
     },
     {
      "params": {
@@ -3593,8 +3593,8 @@
       "max_features": 0.5,
       "max_depth": null
      },
-     "mean": 0.4087,
-     "std": 0.1105
+     "mean": 0.4101,
+     "std": 0.1101
     },
     {
      "params": {
@@ -3603,8 +3603,8 @@
       "max_features": "sqrt",
       "max_depth": 16
      },
-     "mean": 0.499,
-     "std": 0.1043
+     "mean": 0.5058,
+     "std": 0.1074
     },
     {
      "params": {
@@ -3613,8 +3613,8 @@
       "max_features": 1.0,
       "max_depth": 8
      },
-     "mean": 0.6482,
-     "std": 0.14
+     "mean": 0.6474,
+     "std": 0.1467
     },
     {
      "params": {
@@ -3623,8 +3623,8 @@
       "max_features": 0.7,
       "max_depth": 8
      },
-     "mean": 0.6518,
-     "std": 0.1124
+     "mean": 0.6498,
+     "std": 0.1142
     },
     {
      "params": {
@@ -3633,8 +3633,8 @@
       "max_features": 0.7,
       "max_depth": 12
      },
-     "mean": 0.6479,
-     "std": 0.1141
+     "mean": 0.6507,
+     "std": 0.1159
     },
     {
      "params": {
@@ -3643,8 +3643,8 @@
       "max_features": 0.7,
       "max_depth": null
      },
-     "mean": 0.6477,
-     "std": 0.1104
+     "mean": 0.651,
+     "std": 0.1143
     },
     {
      "params": {
@@ -3653,8 +3653,8 @@
       "max_features": 0.7,
       "max_depth": 6
      },
-     "mean": 0.5172,
-     "std": 0.1011
+     "mean": 0.5204,
+     "std": 0.1047
     },
     {
      "params": {
@@ -3663,8 +3663,8 @@
       "max_features": "sqrt",
       "max_depth": 16
      },
-     "mean": 0.6765,
-     "std": 0.0971
+     "mean": 0.6404,
+     "std": 0.0984
     },
     {
      "params": {
@@ -3673,8 +3673,8 @@
       "max_features": 1.0,
       "max_depth": 4
      },
-     "mean": 0.6116,
-     "std": 0.1413
+     "mean": 0.6136,
+     "std": 0.1391
     },
     {
      "params": {
@@ -3683,8 +3683,8 @@
       "max_features": 1.0,
       "max_depth": 12
      },
-     "mean": 0.5284,
-     "std": 0.1175
+     "mean": 0.5281,
+     "std": 0.1176
     },
     {
      "params": {
@@ -3693,8 +3693,8 @@
       "max_features": "sqrt",
       "max_depth": 4
      },
-     "mean": 0.5533,
-     "std": 0.1068
+     "mean": 0.5657,
+     "std": 0.1112
     },
     {
      "params": {
@@ -3703,8 +3703,8 @@
       "max_features": "sqrt",
       "max_depth": null
      },
-     "mean": 0.609,
-     "std": 0.0808
+     "mean": 0.6214,
+     "std": 0.0795
     }
    ]
   },
@@ -3764,8 +3764,8 @@
      10
     ]
    },
-   "default_cv": 0.6285,
-   "best_cv": 0.7185,
+   "default_cv": 0.6249,
+   "best_cv": 0.7195,
    "best_params": {
     "subsample": 0.95,
     "reg_lambda": 3,
@@ -3786,8 +3786,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.6
      },
-     "mean": 0.6245,
-     "std": 0.1162
+     "mean": 0.6533,
+     "std": 0.1339
     },
     {
      "params": {
@@ -3799,8 +3799,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.3937,
-     "std": 0.0999
+     "mean": 0.3948,
+     "std": 0.0974
     },
     {
      "params": {
@@ -3812,8 +3812,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.4207,
-     "std": 0.0894
+     "mean": 0.4204,
+     "std": 0.0893
     },
     {
      "params": {
@@ -3825,8 +3825,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 1.0
      },
-     "mean": 0.6989,
-     "std": 0.1151
+     "mean": 0.7038,
+     "std": 0.1097
     },
     {
      "params": {
@@ -3838,8 +3838,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.6
      },
-     "mean": 0.6846,
-     "std": 0.0989
+     "mean": 0.6958,
+     "std": 0.0854
     },
     {
      "params": {
@@ -3851,8 +3851,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4622,
-     "std": 0.0723
+     "mean": 0.4445,
+     "std": 0.0728
     },
     {
      "params": {
@@ -3864,8 +3864,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.4881,
-     "std": 0.092
+     "mean": 0.4888,
+     "std": 0.0913
     },
     {
      "params": {
@@ -3890,8 +3890,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5865,
-     "std": 0.1834
+     "mean": 0.5951,
+     "std": 0.1738
     },
     {
      "params": {
@@ -3903,8 +3903,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5829,
-     "std": 0.1784
+     "mean": 0.6164,
+     "std": 0.1465
     },
     {
      "params": {
@@ -3916,8 +3916,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 1.0
      },
-     "mean": 0.6201,
-     "std": 0.1383
+     "mean": 0.6241,
+     "std": 0.1408
     },
     {
      "params": {
@@ -3929,8 +3929,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.6
      },
-     "mean": 0.5678,
-     "std": 0.2569
+     "mean": 0.6666,
+     "std": 0.1939
     },
     {
      "params": {
@@ -3942,8 +3942,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5846,
-     "std": 0.1539
+     "mean": 0.5853,
+     "std": 0.1526
     },
     {
      "params": {
@@ -3955,8 +3955,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4692,
-     "std": 0.0794
+     "mean": 0.4639,
+     "std": 0.0797
     },
     {
      "params": {
@@ -3968,8 +3968,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.1866,
-     "std": 0.0377
+     "mean": 0.1806,
+     "std": 0.0393
     },
     {
      "params": {
@@ -3981,8 +3981,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.5639,
-     "std": 0.0846
+     "mean": 0.5509,
+     "std": 0.0826
     },
     {
      "params": {
@@ -3994,8 +3994,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.6
      },
-     "mean": 0.3861,
-     "std": 0.0903
+     "mean": 0.3864,
+     "std": 0.0893
     },
     {
      "params": {
@@ -4007,8 +4007,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.6696,
-     "std": 0.1703
+     "mean": 0.6688,
+     "std": 0.1557
     },
     {
      "params": {
@@ -4020,8 +4020,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.6454,
-     "std": 0.0944
+     "mean": 0.6451,
+     "std": 0.0949
     },
     {
      "params": {
@@ -4033,8 +4033,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.1818,
-     "std": 0.058
+     "mean": 0.1817,
+     "std": 0.0572
     },
     {
      "params": {
@@ -4046,8 +4046,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.8
      },
-     "mean": 0.6156,
-     "std": 0.1159
+     "mean": 0.621,
+     "std": 0.1073
     },
     {
      "params": {
@@ -4059,8 +4059,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.8
      },
-     "mean": 0.6802,
-     "std": 0.1368
+     "mean": 0.697,
+     "std": 0.0785
     },
     {
      "params": {
@@ -4072,8 +4072,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4773,
-     "std": 0.0825
+     "mean": 0.4818,
+     "std": 0.0901
     },
     {
      "params": {
@@ -4085,8 +4085,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.6122,
-     "std": 0.0463
+     "mean": 0.6002,
+     "std": 0.0439
     },
     {
      "params": {
@@ -4098,8 +4098,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.6059,
-     "std": 0.0459
+     "mean": 0.6093,
+     "std": 0.0476
     },
     {
      "params": {
@@ -4111,8 +4111,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5862,
-     "std": 0.0492
+     "mean": 0.5878,
+     "std": 0.0535
     },
     {
      "params": {
@@ -4124,8 +4124,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.8
      },
-     "mean": 0.2676,
-     "std": 0.0791
+     "mean": 0.2659,
+     "std": 0.0804
     },
     {
      "params": {
@@ -4137,8 +4137,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.4486,
-     "std": 0.0877
+     "mean": 0.4501,
+     "std": 0.0894
     },
     {
      "params": {
@@ -4150,8 +4150,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4771,
-     "std": 0.0838
+     "mean": 0.4809,
+     "std": 0.0807
     },
     {
      "params": {
@@ -4164,7 +4164,7 @@
       "colsample_bytree": 0.6
      },
      "mean": 0.4271,
-     "std": 0.0864
+     "std": 0.0849
     },
     {
      "params": {
@@ -4177,7 +4177,7 @@
       "colsample_bytree": 0.8
      },
      "mean": 0.1702,
-     "std": 0.0569
+     "std": 0.0563
     },
     {
      "params": {
@@ -4189,7 +4189,7 @@
       "learning_rate": 0.01,
       "colsample_bytree": 1.0
      },
-     "mean": 0.4024,
+     "mean": 0.4029,
      "std": 0.1098
     },
     {
@@ -4202,8 +4202,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4874,
-     "std": 0.0911
+     "mean": 0.4857,
+     "std": 0.0914
     },
     {
      "params": {
@@ -4215,8 +4215,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.3205,
-     "std": 0.0751
+     "mean": 0.3244,
+     "std": 0.0691
     },
     {
      "params": {
@@ -4228,8 +4228,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.8
      },
-     "mean": 0.6216,
-     "std": 0.198
+     "mean": 0.6399,
+     "std": 0.1539
     },
     {
      "params": {
@@ -4241,8 +4241,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.6
      },
-     "mean": 0.6869,
-     "std": 0.1436
+     "mean": 0.6685,
+     "std": 0.1467
     },
     {
      "params": {
@@ -4254,8 +4254,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.2769,
-     "std": 0.0546
+     "mean": 0.273,
+     "std": 0.0574
     },
     {
      "params": {
@@ -4267,8 +4267,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.6276,
-     "std": 0.113
+     "mean": 0.62,
+     "std": 0.1127
     },
     {
      "params": {
@@ -4280,8 +4280,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.7185,
-     "std": 0.1235
+     "mean": 0.7195,
+     "std": 0.1241
     },
     {
      "params": {
@@ -4293,8 +4293,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5811,
-     "std": 0.108
+     "mean": 0.6538,
+     "std": 0.1176
     },
     {
      "params": {
@@ -4306,8 +4306,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.6
      },
-     "mean": 0.6054,
-     "std": 0.1051
+     "mean": 0.5908,
+     "std": 0.0552
     },
     {
      "params": {
@@ -4319,8 +4319,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.8
      },
-     "mean": 0.7075,
-     "std": 0.0772
+     "mean": 0.711,
+     "std": 0.0687
     },
     {
      "params": {
@@ -4332,8 +4332,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.6
      },
-     "mean": 0.6702,
-     "std": 0.1766
+     "mean": 0.6767,
+     "std": 0.158
     },
     {
      "params": {
@@ -4345,8 +4345,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.6
      },
-     "mean": 0.5319,
-     "std": 0.0741
+     "mean": 0.5272,
+     "std": 0.082
     },
     {
      "params": {
@@ -4358,8 +4358,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5913,
-     "std": 0.0482
+     "mean": 0.5912,
+     "std": 0.0493
     },
     {
      "params": {
@@ -4371,8 +4371,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.4378,
-     "std": 0.117
+     "mean": 0.4376,
+     "std": 0.1167
     },
     {
      "params": {
@@ -4384,8 +4384,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.6
      },
-     "mean": 0.6093,
-     "std": 0.1204
+     "mean": 0.6182,
+     "std": 0.1308
     },
     {
      "params": {
@@ -4397,8 +4397,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.6133,
-     "std": 0.132
+     "mean": 0.6202,
+     "std": 0.1297
     },
     {
      "params": {
@@ -4410,8 +4410,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.6
      },
-     "mean": 0.63,
-     "std": 0.0695
+     "mean": 0.6275,
+     "std": 0.0716
     },
     {
      "params": {
@@ -4423,8 +4423,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.6577,
-     "std": 0.132
+     "mean": 0.6527,
+     "std": 0.1077
     },
     {
      "params": {
@@ -4436,8 +4436,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.3878,
-     "std": 0.0979
+     "mean": 0.3802,
+     "std": 0.095
     },
     {
      "params": {
@@ -4449,8 +4449,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.6215,
-     "std": 0.1675
+     "mean": 0.6152,
+     "std": 0.1662
     },
     {
      "params": {
@@ -4462,8 +4462,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5609,
-     "std": 0.0492
+     "mean": 0.5606,
+     "std": 0.0484
     },
     {
      "params": {
@@ -4475,8 +4475,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 1.0
      },
-     "mean": 0.6103,
-     "std": 0.1543
+     "mean": 0.6084,
+     "std": 0.1556
     },
     {
      "params": {
@@ -4488,8 +4488,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5154,
-     "std": 0.0845
+     "mean": 0.5168,
+     "std": 0.086
     },
     {
      "params": {
@@ -4501,8 +4501,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.6
      },
-     "mean": 0.578,
-     "std": 0.1177
+     "mean": 0.5707,
+     "std": 0.1366
     },
     {
      "params": {
@@ -4514,8 +4514,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 1.0
      },
-     "mean": 0.4894,
-     "std": 0.0827
+     "mean": 0.4906,
+     "std": 0.0853
     },
     {
      "params": {
@@ -4527,8 +4527,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.6028,
-     "std": 0.2121
+     "mean": 0.6219,
+     "std": 0.2162
     },
     {
      "params": {
@@ -4540,8 +4540,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.5203,
-     "std": 0.0942
+     "mean": 0.5044,
+     "std": 0.0851
     },
     {
      "params": {
@@ -4553,8 +4553,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.2795,
-     "std": 0.0705
+     "mean": 0.2796,
+     "std": 0.0712
     }
    ]
   },
@@ -4624,18 +4624,18 @@
      1
     ]
    },
-   "default_cv": 0.5218,
-   "best_cv": 0.6161,
+   "default_cv": 0.5247,
+   "best_cv": 0.6333,
    "best_params": {
     "subsample_freq": 1,
-    "subsample": 0.6,
+    "subsample": 0.8,
     "reg_lambda": 3,
-    "num_leaves": 31,
-    "n_estimators": 600,
+    "num_leaves": 15,
+    "n_estimators": 400,
     "min_child_samples": 5,
-    "max_depth": -1,
-    "learning_rate": 0.06,
-    "colsample_bytree": 1.0
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "colsample_bytree": 0.6
    },
    "trials": [
     {
@@ -4650,8 +4650,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.4619,
-     "std": 0.1146
+     "mean": 0.4599,
+     "std": 0.114
     },
     {
      "params": {
@@ -4665,8 +4665,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.8
      },
-     "mean": 0.4163,
-     "std": 0.323
+     "mean": 0.4168,
+     "std": 0.3308
     },
     {
      "params": {
@@ -4680,8 +4680,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.4118,
-     "std": 0.1146
+     "mean": 0.4138,
+     "std": 0.112
     },
     {
      "params": {
@@ -4695,8 +4695,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.8
      },
-     "mean": 0.2848,
-     "std": 0.1031
+     "mean": 0.2843,
+     "std": 0.108
     },
     {
      "params": {
@@ -4710,8 +4710,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5239,
-     "std": 0.055
+     "mean": 0.5215,
+     "std": 0.0569
     },
     {
      "params": {
@@ -4725,7 +4725,7 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.8
      },
-     "mean": 0.3156,
+     "mean": 0.3164,
      "std": 0.1089
     },
     {
@@ -4740,8 +4740,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.6161,
-     "std": 0.2116
+     "mean": 0.6322,
+     "std": 0.198
     },
     {
      "params": {
@@ -4755,8 +4755,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4417,
-     "std": 0.1192
+     "mean": 0.4383,
+     "std": 0.1188
     },
     {
      "params": {
@@ -4770,8 +4770,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5324,
-     "std": 0.1073
+     "mean": 0.5293,
+     "std": 0.1152
     },
     {
      "params": {
@@ -4785,8 +4785,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.547,
-     "std": 0.0998
+     "mean": 0.5485,
+     "std": 0.1012
     },
     {
      "params": {
@@ -4816,7 +4816,7 @@
       "colsample_bytree": 0.8
      },
      "mean": 0.404,
-     "std": 0.1226
+     "std": 0.123
     },
     {
      "params": {
@@ -4830,8 +4830,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.8
      },
-     "mean": 0.444,
-     "std": 0.1339
+     "mean": 0.446,
+     "std": 0.1338
     },
     {
      "params": {
@@ -4846,7 +4846,7 @@
       "colsample_bytree": 0.8
      },
      "mean": 0.3431,
-     "std": 0.1143
+     "std": 0.1137
     },
     {
      "params": {
@@ -4860,7 +4860,7 @@
       "learning_rate": 0.01,
       "colsample_bytree": 1.0
      },
-     "mean": 0.489,
+     "mean": 0.4889,
      "std": 0.0583
     },
     {
@@ -4876,7 +4876,7 @@
       "colsample_bytree": 1.0
      },
      "mean": 0.5547,
-     "std": 0.0693
+     "std": 0.0725
     },
     {
      "params": {
@@ -4890,8 +4890,8 @@
       "learning_rate": 0.01,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4292,
-     "std": 0.133
+     "mean": 0.4311,
+     "std": 0.1331
     },
     {
      "params": {
@@ -4905,8 +4905,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4294,
-     "std": 0.1218
+     "mean": 0.4285,
+     "std": 0.1223
     },
     {
      "params": {
@@ -4920,8 +4920,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.6136,
-     "std": 0.1962
+     "mean": 0.6333,
+     "std": 0.1894
     },
     {
      "params": {
@@ -4935,8 +4935,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.5673,
-     "std": 0.203
+     "mean": 0.6133,
+     "std": 0.1725
     },
     {
      "params": {
@@ -4950,8 +4950,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.3794,
-     "std": 0.1056
+     "mean": 0.3778,
+     "std": 0.1048
     },
     {
      "params": {
@@ -4965,8 +4965,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.3899,
-     "std": 0.1424
+     "mean": 0.3873,
+     "std": 0.1375
     },
     {
      "params": {
@@ -4980,8 +4980,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5738,
-     "std": 0.1966
+     "mean": 0.578,
+     "std": 0.1933
     },
     {
      "params": {
@@ -4995,8 +4995,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.6011,
-     "std": 0.1196
+     "mean": 0.5788,
+     "std": 0.1388
     },
     {
      "params": {
@@ -5010,8 +5010,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5929,
-     "std": 0.0326
+     "mean": 0.5953,
+     "std": 0.035
     },
     {
      "params": {
@@ -5025,8 +5025,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.1755,
-     "std": 0.0596
+     "mean": 0.1754,
+     "std": 0.0599
     },
     {
      "params": {
@@ -5055,8 +5055,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5124,
-     "std": 0.2547
+     "mean": 0.4896,
+     "std": 0.3035
     },
     {
      "params": {
@@ -5070,8 +5070,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.4238,
-     "std": 0.1682
+     "mean": 0.4218,
+     "std": 0.1719
     },
     {
      "params": {
@@ -5085,8 +5085,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5545,
-     "std": 0.1721
+     "mean": 0.5615,
+     "std": 0.1645
     },
     {
      "params": {
@@ -5100,8 +5100,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.1232,
-     "std": 0.0363
+     "mean": 0.1235,
+     "std": 0.0358
     },
     {
      "params": {
@@ -5115,8 +5115,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.8
      },
-     "mean": 0.527,
-     "std": 0.1813
+     "mean": 0.4973,
+     "std": 0.2564
     },
     {
      "params": {
@@ -5130,8 +5130,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 1.0
      },
-     "mean": 0.4575,
-     "std": 0.0797
+     "mean": 0.458,
+     "std": 0.0792
     },
     {
      "params": {
@@ -5145,8 +5145,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5211,
-     "std": 0.0754
+     "mean": 0.523,
+     "std": 0.0735
     },
     {
      "params": {
@@ -5160,8 +5160,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5035,
-     "std": 0.1507
+     "mean": 0.4913,
+     "std": 0.159
     },
     {
      "params": {
@@ -5175,8 +5175,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5637,
-     "std": 0.1418
+     "mean": 0.5774,
+     "std": 0.1266
     },
     {
      "params": {
@@ -5190,8 +5190,8 @@
       "learning_rate": 0.3,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5891,
-     "std": 0.1789
+     "mean": 0.5594,
+     "std": 0.2061
     },
     {
      "params": {
@@ -5205,8 +5205,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.3226,
-     "std": 0.1142
+     "mean": 0.3227,
+     "std": 0.114
     },
     {
      "params": {
@@ -5220,8 +5220,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.6032,
-     "std": 0.1032
+     "mean": 0.6133,
+     "std": 0.0972
     },
     {
      "params": {
@@ -5235,8 +5235,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.8
      },
-     "mean": 0.433,
-     "std": 0.1378
+     "mean": 0.4378,
+     "std": 0.1377
     },
     {
      "params": {
@@ -5250,8 +5250,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5167,
-     "std": 0.0737
+     "mean": 0.5158,
+     "std": 0.0851
     },
     {
      "params": {
@@ -5265,8 +5265,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4673,
-     "std": 0.0751
+     "mean": 0.4668,
+     "std": 0.074
     },
     {
      "params": {
@@ -5281,7 +5281,7 @@
       "colsample_bytree": 0.8
      },
      "mean": 0.3288,
-     "std": 0.1169
+     "std": 0.117
     },
     {
      "params": {
@@ -5310,8 +5310,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4684,
-     "std": 0.1355
+     "mean": 0.4715,
+     "std": 0.1497
     },
     {
      "params": {
@@ -5325,8 +5325,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5595,
-     "std": 0.0569
+     "mean": 0.5639,
+     "std": 0.059
     },
     {
      "params": {
@@ -5340,8 +5340,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.8
      },
-     "mean": 0.4414,
-     "std": 0.129
+     "mean": 0.441,
+     "std": 0.1284
     },
     {
      "params": {
@@ -5370,8 +5370,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.4148,
-     "std": 0.1207
+     "mean": 0.4143,
+     "std": 0.1208
     },
     {
      "params": {
@@ -5385,8 +5385,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.5288,
-     "std": 0.0501
+     "mean": 0.5276,
+     "std": 0.0547
     },
     {
      "params": {
@@ -5400,8 +5400,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4959,
-     "std": 0.1958
+     "mean": 0.4999,
+     "std": 0.2067
     },
     {
      "params": {
@@ -5415,8 +5415,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.3608,
-     "std": 0.1426
+     "mean": 0.36,
+     "std": 0.1365
     },
     {
      "params": {
@@ -5430,8 +5430,8 @@
       "learning_rate": 0.02,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4929,
-     "std": 0.0779
+     "mean": 0.4916,
+     "std": 0.0782
     },
     {
      "params": {
@@ -5445,8 +5445,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.8
      },
-     "mean": 0.5203,
-     "std": 0.0661
+     "mean": 0.5237,
+     "std": 0.0677
     },
     {
      "params": {
@@ -5460,8 +5460,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.3877,
-     "std": 0.1225
+     "mean": 0.3882,
+     "std": 0.1219
     },
     {
      "params": {
@@ -5475,8 +5475,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4086,
-     "std": 0.1861
+     "mean": 0.4134,
+     "std": 0.1939
     },
     {
      "params": {
@@ -5490,8 +5490,8 @@
       "learning_rate": 0.005,
       "colsample_bytree": 0.6
      },
-     "mean": 0.4803,
-     "std": 0.1218
+     "mean": 0.4796,
+     "std": 0.1206
     },
     {
      "params": {
@@ -5505,8 +5505,8 @@
       "learning_rate": 0.03,
       "colsample_bytree": 0.6
      },
-     "mean": 0.5739,
-     "std": 0.0708
+     "mean": 0.5838,
+     "std": 0.0522
     },
     {
      "params": {
@@ -5520,8 +5520,8 @@
       "learning_rate": 0.1,
       "colsample_bytree": 1.0
      },
-     "mean": 0.4281,
-     "std": 0.192
+     "mean": 0.4378,
+     "std": 0.1754
     },
     {
      "params": {
@@ -5535,8 +5535,8 @@
       "learning_rate": 0.06,
       "colsample_bytree": 1.0
      },
-     "mean": 0.5557,
-     "std": 0.0889
+     "mean": 0.5581,
+     "std": 0.0904
     }
    ]
   }

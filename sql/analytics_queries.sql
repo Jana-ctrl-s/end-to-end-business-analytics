@@ -32,7 +32,6 @@ SELECT
     total_customers,
     total_revenue_usd,
     total_profit_usd,
-    avg_csat_score,
     churn_rate_pct,
     gdp_growth_pct
 FROM vw_regional_performance
@@ -51,21 +50,15 @@ JOIN stg_customer_360 c360 ON dc.customer_id = c360.customer_id
 GROUP BY signup_quarter
 ORDER BY signup_quarter;
 
--- Q4: Churn Drivers by Contract Type & CSAT Satisfaction Band
+-- Q4: Churn by Customer Segment
 SELECT
-    contract_type,
-    CASE
-        WHEN avg_csat < 3.0 THEN 'Low (<3.0)'
-        WHEN avg_csat < 4.0 THEN 'Moderate (3.0-3.9)'
-        ELSE 'High (4.0-5.0)'
-    END AS csat_band,
+    segment,
     COUNT(*) AS customers,
     ROUND(100.0 * AVG(is_churned), 2) AS churn_rate_pct,
-    ROUND(AVG(recency_days), 1) AS avg_recency_days,
-    ROUND(AVG(escalation_rate) * 100.0, 2) AS avg_escalation_pct
+    ROUND(AVG(recency_days), 1) AS avg_recency_days
 FROM stg_customer_360
-GROUP BY contract_type, csat_band
-ORDER BY contract_type, churn_rate_pct DESC;
+GROUP BY segment
+ORDER BY churn_rate_pct DESC;
 
 -- Q5: Product Category Profitability & Margin Comparison
 SELECT
@@ -74,8 +67,7 @@ SELECT
     units_sold,
     category_revenue_usd,
     category_profit_usd,
-    profit_margin_pct,
-    competitor_price_index
+    profit_margin_pct
 FROM vw_product_profitability
 ORDER BY profit_margin_pct DESC;
 
@@ -107,14 +99,3 @@ SELECT
 FROM stg_orders_clean
 GROUP BY discount_tier
 ORDER BY net_margin_pct DESC;
-
--- Q8: External Competitive Price Pressure vs Customer Churn by Primary Category
-SELECT
-    c.primary_category,
-    COUNT(*) AS customers,
-    ROUND(AVG(c.competitor_price_index), 3) AS avg_price_index,
-    ROUND(100.0 * AVG(c.is_churned), 2) AS churn_rate_pct,
-    ROUND(AVG(c.next_12m_revenue_usd), 2) AS avg_next_12m_rev_usd
-FROM stg_customer_360 c
-GROUP BY c.primary_category
-ORDER BY avg_price_index DESC;

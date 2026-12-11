@@ -21,20 +21,11 @@ class CustomerFeaturesInput(BaseModel):
                 "avg_order_value_usd": 1644.44,
                 "recent_90d_revenue_usd": 3850.0,
                 "spend_momentum_ratio": 1.01,
-                "avg_discount_pct": 0.08,
-                "avg_delivery_days": 3.4,
                 "return_rate": 0.02,
                 "support_tickets_count": 2,
-                "avg_resolution_hours": 9.5,
-                "avg_csat": 4.45,
-                "avg_nps": 8.5,
-                "escalation_rate": 0.0,
                 "gdp_growth_pct": 2.8,
                 "fx_rate_to_usd": 1.0,
-                "competitor_price_index": 0.98,
                 "segment": "Enterprise",
-                "contract_type": "Annual",
-                "acquisition_channel": "Direct Sales",
                 "macro_region": "North America",
                 "primary_category": "Cloud Software",
             }
@@ -49,20 +40,11 @@ class CustomerFeaturesInput(BaseModel):
     avg_order_value_usd: float = Field(ge=0.0)
     recent_90d_revenue_usd: float = Field(ge=0.0)
     spend_momentum_ratio: float = Field(ge=0.0, le=20.0)
-    avg_discount_pct: float = Field(ge=0.0, le=0.5)
-    avg_delivery_days: float = Field(ge=0.5, le=45.0)
     return_rate: float = Field(ge=0.0, le=1.0)
     support_tickets_count: int = Field(ge=0, le=500)
-    avg_resolution_hours: float = Field(ge=0.0, le=168.0)
-    avg_csat: float = Field(ge=1.0, le=5.0)
-    avg_nps: float = Field(ge=0.0, le=10.0)
-    escalation_rate: float = Field(ge=0.0, le=1.0)
     gdp_growth_pct: float = Field(ge=-25.0, le=30.0)
     fx_rate_to_usd: float = Field(gt=0.0)
-    competitor_price_index: float = Field(ge=0.5, le=2.0)
     segment: Literal["Enterprise", "Mid-Market", "SMB"]
-    contract_type: Literal["Monthly", "Annual", "2-Year"]
-    acquisition_channel: str = Field(min_length=2)
     macro_region: str = Field(min_length=2)
     primary_category: str = Field(min_length=2)
 

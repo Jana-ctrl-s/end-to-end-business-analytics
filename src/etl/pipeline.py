@@ -205,7 +205,6 @@ class ETLPipeline:
         regions: pd.DataFrame,
         products: pd.DataFrame,
         macro_df: pd.DataFrame,
-        competitor_df: pd.DataFrame,
         outcomes: pd.DataFrame,
         cutoff_date: str | None = None,
     ) -> pd.DataFrame:
@@ -231,8 +230,6 @@ class ETLPipeline:
                 hist_total_revenue_usd=("gross_revenue_usd", "sum"),
                 hist_total_profit_usd=("net_profit_usd", "sum"),
                 avg_order_value_usd=("gross_revenue_usd", "mean"),
-                avg_discount_pct=("discount_pct", "mean"),
-                avg_delivery_days=("delivery_days", "mean"),
                 return_rate=("order_status", lambda s: float((s == "Returned").mean())),
             )
             .reset_index()
@@ -261,10 +258,6 @@ class ETLPipeline:
             hist_inter.groupby("customer_id")
             .agg(
                 support_tickets_count=("interaction_id", "count"),
-                avg_resolution_hours=("resolution_hours", "mean"),
-                avg_csat=("csat_score", "mean"),
-                avg_nps=("nps_score", "mean"),
-                escalation_rate=("escalated", "mean"),
             )
             .reset_index()
         )
@@ -275,8 +268,6 @@ class ETLPipeline:
                     "customer_id",
                     "customer_code",
                     "segment",
-                    "contract_type",
-                    "acquisition_channel",
                     "region_id",
                     "account_tenure_days",
                 ]
@@ -303,18 +294,9 @@ class ETLPipeline:
 
         c360["recent_90d_revenue_usd"] = c360["recent_90d_revenue_usd"].fillna(0.0)
         c360["primary_category"] = c360["primary_category"].fillna("Cloud Software")
-        c360 = c360.merge(
-            competitor_df[["category", "competitor_price_index"]],
-            left_on="primary_category",
-            right_on="category",
-            how="left",
-        ).drop(columns=["category", "region_id"])
+        c360 = c360.drop(columns=["region_id"])
 
         c360["support_tickets_count"] = c360["support_tickets_count"].fillna(0).astype(int)
-        c360["avg_resolution_hours"] = c360["avg_resolution_hours"].fillna(0.0).round(2)
-        c360["avg_csat"] = c360["avg_csat"].fillna(3.8).round(2)
-        c360["avg_nps"] = c360["avg_nps"].fillna(7.0).round(2)
-        c360["escalation_rate"] = c360["escalation_rate"].fillna(0.0).round(4)
 
         c360["spend_momentum_ratio"] = (
             c360["recent_90d_revenue_usd"] / ((c360["hist_total_revenue_usd"] / 4.0) + 100.0)
@@ -328,8 +310,6 @@ class ETLPipeline:
             "hist_total_profit_usd",
             "avg_order_value_usd",
             "recent_90d_revenue_usd",
-            "avg_delivery_days",
-            "avg_discount_pct",
             "return_rate",
         ):
             c360[col] = c360[col].round(4)
@@ -390,7 +370,6 @@ class ETLPipeline:
             regions=raw_tables["dim_regions"],
             products=raw_tables["dim_products"],
             macro_df=macro_df,
-            competitor_df=comp_df,
             outcomes=raw_tables["customer_future_outcomes"],
         )
 

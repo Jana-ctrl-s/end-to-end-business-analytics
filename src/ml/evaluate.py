@@ -64,7 +64,7 @@ def _plot_eda_revenue_trend(orders: pd.DataFrame) -> None:
         marker="s",
         lw=2.2,
         color=PALETTE["green"],
-        label="Net Profit ($K)",
+        label="Net Revenue ($K)",
     )
     cutoff_month = settings.feature_cutoff_date[:7]
     cutoff_idx = max(0, int((monthly["order_month"] <= cutoff_month).sum()) - 1)
@@ -80,7 +80,7 @@ def _plot_eda_revenue_trend(orders: pd.DataFrame) -> None:
     ax.set_xticklabels(monthly["order_month"].iloc[::step], rotation=35, ha="right")
     ax.set_ylabel("USD (Thousands)")
     ax.set_title(
-        "Monthly Gross Revenue & Net Profit Trajectory "
+        "Monthly Gross Revenue & Net Revenue Trajectory "
         f"({monthly['order_month'].iloc[0]} to {monthly['order_month'].iloc[-1]})"
     )
     ax.grid(axis="y", alpha=0.3)
@@ -124,10 +124,6 @@ def _plot_eda_correlation_heatmap(c360: pd.DataFrame) -> None:
         "order_frequency",
         "hist_total_revenue_usd",
         "spend_momentum_ratio",
-        "avg_csat",
-        "escalation_rate",
-        "avg_delivery_days",
-        "competitor_price_index",
         "is_churned",
         "next_12m_revenue_usd",
     ]
@@ -150,38 +146,21 @@ def _plot_eda_correlation_heatmap(c360: pd.DataFrame) -> None:
 
 
 def _plot_eda_churn_drivers(c360: pd.DataFrame) -> None:
-    """Plot churn rate by contract type and CSAT band."""
+    """Plot churn rate by customer segment and order-count band."""
     temp = c360.copy()
-    temp["csat_band"] = pd.cut(
-        temp["avg_csat"],
-        bins=[0.0, 2.99, 3.99, 5.1],
-        labels=["Low (<3.0)", "Moderate (3.0–3.9)", "High (4.0–5.0)"],
+    temp["order_band"] = pd.cut(
+        temp["order_frequency"], bins=[0, 1, 3, 9, np.inf], labels=["1", "2-3", "4-9", "10+"]
     )
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.6))
-
-    contract_df = (
-        temp.groupby("contract_type")["is_churned"].mean().mul(100).sort_values(ascending=False)
-    )
-    ax1.bar(
-        contract_df.index,
-        contract_df.values,
-        color=[PALETTE["orange"], PALETTE["purple"], PALETTE["green"]],
-        width=0.5,
-    )
-    ax1.set_ylabel("Churn Rate (%)")
-    ax1.set_title("Churn Rate by Contract Commitment")
-    ax1.grid(axis="y", alpha=0.3)
-
-    csat_df = temp.groupby("csat_band", observed=False)["is_churned"].mean().mul(100)
-    ax2.bar(
-        csat_df.index.astype(str),
-        csat_df.values,
-        color=[PALETTE["red"], PALETTE["orange"], PALETTE["green"]],
-        width=0.5,
-    )
-    ax2.set_ylabel("Churn Rate (%)")
-    ax2.set_title("Churn Rate by CSAT Satisfaction Tier")
-    ax2.grid(axis="y", alpha=0.3)
+    for ax, column, title in (
+        (ax1, "segment", "Churn Rate by Customer Segment"),
+        (ax2, "order_band", "Churn Rate by Number of Past Orders"),
+    ):
+        rates = temp.groupby(column, observed=False)["is_churned"].mean().mul(100)
+        ax.bar(rates.index.astype(str), rates.values, color=PALETTE["deep_blue"], width=0.5)
+        ax.set_ylabel("Churn Rate (%)")
+        ax.set_title(title)
+        ax.grid(axis="y", alpha=0.3)
     plt.tight_layout()
     plt.savefig(settings.figures_dir / "eda_churn_drivers.png")
     plt.close(fig)
@@ -325,10 +304,10 @@ def _plot_clustering_analysis(clust_eval: dict[str, Any], c360: pd.DataFrame) ->
     ax1.grid(alpha=0.3)
 
     persona_colors = {
-        "Enterprise Champions": PALETTE["green"],
-        "Loyal Growth Mid-Market": PALETTE["cyan"],
-        "At-Risk High-Friction": PALETTE["red"],
-        "Dormant Price-Sensitive": PALETTE["orange"],
+        "Top Wholesale Buyers": PALETTE["green"],
+        "Regular Buyers": PALETTE["cyan"],
+        "Occasional Buyers": PALETTE["red"],
+        "Lapsed Buyers": PALETTE["orange"],
     }
     for label, grp in c360.groupby("cluster_label"):
         ax2.scatter(
@@ -382,7 +361,6 @@ def run_error_analysis(
             "fn_avg_probability": (
                 round(float(fn_df["y_prob"].mean()), 3) if len(fn_df) else 0.0
             ),
-            "fn_avg_csat": round(float(fn_df["avg_csat"].mean()), 2) if len(fn_df) else 0.0,
             "business_note": (
                 "False Negatives carry higher revenue loss risk than False Positives; "
                 "lowering probability alert threshold from 0.50 to 0.42 improves recall "
