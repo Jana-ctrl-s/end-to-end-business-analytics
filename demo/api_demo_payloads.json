@@ -1,0 +1,91 @@
+{
+  "lapsed_smb_customer": {
+    "account_tenure_days": 340,
+    "recency_days": 310.0,
+    "order_frequency": 1,
+    "hist_total_revenue_usd": 400.0,
+    "hist_total_profit_usd": 168.0,
+    "avg_order_value_usd": 400.0,
+    "recent_90d_revenue_usd": 0.0,
+    "spend_momentum_ratio": 0.0,
+    "return_rate": 0.5,
+    "support_tickets_count": 2,
+    "gdp_growth_pct": 2.1,
+    "fx_rate_to_usd": 1.0,
+    "segment": "SMB",
+    "macro_region": "United Kingdom",
+    "primary_category": "Other Giftware"
+  },
+  "top_wholesale_buyer": {
+    "account_tenure_days": 373,
+    "recency_days": 0.0,
+    "order_frequency": 89,
+    "hist_total_revenue_usd": 550457.64,
+    "hist_total_profit_usd": 538811.04,
+    "avg_order_value_usd": 6184.92,
+    "recent_90d_revenue_usd": 126313.39,
+    "spend_momentum_ratio": 0.9172,
+    "return_rate": 0.0674,
+    "support_tickets_count": 6,
+    "gdp_growth_pct": 2.26,
+    "fx_rate_to_usd": 0.6343,
+    "segment": "Enterprise",
+    "macro_region": "United Kingdom",
+    "primary_category": "Home Decor & Garden"
+  },
+  "batch_3_customers": {
+    "records": [
+      {
+        "account_tenure_days": 340,
+        "recency_days": 310.0,
+        "order_frequency": 1,
+        "hist_total_revenue_usd": 400.0,
+        "hist_total_profit_usd": 168.0,
+        "avg_order_value_usd": 400.0,
+        "recent_90d_revenue_usd": 0.0,
+        "spend_momentum_ratio": 0.0,
+        "return_rate": 0.5,
+        "support_tickets_count": 2,
+        "gdp_growth_pct": 2.1,
+        "fx_rate_to_usd": 1.0,
+        "segment": "SMB",
+        "macro_region": "United Kingdom",
+        "primary_category": "Other Giftware"
+      },
+      {
+        "account_tenure_days": 280,
+        "recency_days": 95.0,
+        "order_frequency": 4,
+        "hist_total_revenue_usd": 3500.0,
+        "hist_total_profit_usd": 1470.0,
+        "avg_order_value_usd": 875.0,
+        "recent_90d_revenue_usd": 500.0,
+        "spend_momentum_ratio": 0.5128,
+        "return_rate": 0.15,
+        "support_tickets_count": 1,
+        "gdp_growth_pct": 3.5,
+        "fx_rate_to_usd": 1.0,
+        "segment": "Mid-Market",
+        "macro_region": "Western Europe",
+        "primary_category": "Kitchen & Dining"
+      },
+      {
+        "account_tenure_days": 373,
+        "recency_days": 0.0,
+        "order_frequency": 89,
+        "hist_total_revenue_usd": 550457.64,
+        "hist_total_profit_usd": 538811.04,
+        "avg_order_value_usd": 6184.92,
+        "recent_90d_revenue_usd": 126313.39,
+        "spend_momentum_ratio": 0.9172,
+        "return_rate": 0.0674,
+        "support_tickets_count": 6,
+        "gdp_growth_pct": 2.26,
+        "fx_rate_to_usd": 0.6343,
+        "segment": "Enterprise",
+        "macro_region": "United Kingdom",
+        "primary_category": "Home Decor & Garden"
+      }
+    ]
+  }
+}
